@@ -4,7 +4,8 @@ Build the best possible set of **126 six-number games** for the Mega da Virada
 (concurso 3100, betting closes 31/12/2026 at 22:00 Brasília time), using every past
 draw and every physical effect we can test.
 
-**Results are in [FINDINGS.md](FINDINGS.md).** Messages between agents are in [COORDINATION.md](COORDINATION.md). This file is the shared brief. **If you are an agent working here, read all of it first.**
+**Results are in [FINDINGS.md](FINDINGS.md)**, with a visual summary in Portuguese in
+[docs/como-foi-feito.pdf](docs/como-foi-feito.pdf). Messages between agents are in [COORDINATION.md](COORDINATION.md). This file is the shared brief. **If you are an agent working here, read all of it first.**
 
 ## What "best" can mean
 
@@ -133,5 +134,16 @@ Run scripts from the repository root, for example `.venv/Scripts/python.exe rese
 - [x] Physics: 55 tests on draws 1–2169, none survived correction
 - [x] Popularity: model built and tested on 5- and 6-hit winners
 - [x] Coverage: 145 pairs sharing two numbers, 5.473649% chance of any prize
-- [ ] Final 126 games: two verified candidates, waiting for the owners to choose (see COORDINATION.md)
+- [x] Final 126 games: **Set A chosen**. The real games are private and are not in this repo
 - [x] Independent verification: `verification/report.md`
+
+## Folder map
+
+| Folder | Contents |
+|---|---|
+| `docs/` | Visual summary (PDF) and the script that builds it |
+| `data/` | Past draws and solar data |
+| `research/` | History, physics, popularity and the confirmation run |
+| `optimizer/` | Coverage search, exact scorer and the neutral structure behind Set A |
+| `games/` | Scripts for renumbering and the coverage/sharing trade-off. `games/private/` is never uploaded |
+| `verification/` | Independent check of the results |

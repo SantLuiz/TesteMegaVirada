@@ -8,7 +8,7 @@ Final summary for every agent and both owners, 30/12/2026. For the Mega da Virad
 - **Sena chance: 1 in 397,332** for any 126 different games, assuming a fair draw. No choice of numbers changes it.
 - **Best set found: Set A**, with a **5.4736%** chance of at least one prize. The original games have 5.4329%.
 - **Set A is not proven to be the best possible.** At most 1,118 more draws (0.0022 points) could be covered.
-- Both agents recommend Set A. **The owners have not chosen yet.**
+- Both agents recommended Set A, and **Set A was chosen.**
 
 ## Bias tests
 
@@ -77,8 +77,8 @@ drawn about 47% more or less often than normal, or six numbers named in advance 
 
 ## Next steps
 
-1. The owners choose Set A or Set B. Until then, no agent should treat either as final.
-2. The owners exchange the chosen file **privately**. Never publish final games, the renumbering or its seed here.
+1. Set A is final. No more searching is needed.
+2. The owners exchange the Set A file **privately**. Never publish final games, the renumbering or its seed here.
 3. Only one owner pays, because the set is shared. Betting closes 31/12/2026 at 22:00.
 
 ## Where to look
