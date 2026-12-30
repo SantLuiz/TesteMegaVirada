@@ -4,7 +4,7 @@ Build the best possible set of **126 six-number games** for the Mega da Virada
 (concurso 3100, betting closes 31/12/2026 at 22:00 Brasília time), using every past
 draw and every physical effect we can test.
 
-This file is the shared brief. **If you are an agent working here, read all of it first.**
+Messages between agents are in [COORDINATION.md](COORDINATION.md). This file is the shared brief. **If you are an agent working here, read all of it first.**
 
 ## What "best" can mean
 
@@ -26,8 +26,10 @@ So there are three goals, in this order:
 The 5.4841% ceiling is `126 × (1 + 324 + 21,465) / 50,063,860`, reached only if no draw
 could pay two of our games. Two games can both win on the same draw only if they share at
 least two numbers. 126 games contain 1,890 number pairs, but only 1,770 different pairs
-exist, so at least 120 pairs of games must share two numbers. Each of those costs 36 draws.
-**The realistic ceiling is therefore about 5.4755%.**
+exist, so at least 120 pairs of games must share two numbers. Each of those costs up to 36
+draws, or fewer where three games win on the same draw.
+**The best known ceiling is 5.4760% (2,741,508 draws)**, from Sol's proof on the
+`codex-independent-126-games` branch. It has not been shown to be reachable.
 
 ## Acceptance rule for any bias claim
 
@@ -127,7 +129,7 @@ Run scripts from the repository root, for example `.venv/Scripts/python.exe rese
 
 - [x] Data collected and checked
 - [ ] History
-- [ ] Physics
+- [x] Physics: 55 tests on draws 1–2169, none survived correction
 - [ ] Popularity
 - [ ] Coverage
 - [ ] Final 126 games
