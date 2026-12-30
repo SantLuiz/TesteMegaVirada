@@ -128,9 +128,10 @@ Run scripts from the repository root, for example `.venv/Scripts/python.exe rese
 ## Status
 
 - [x] Data collected and checked
-- [ ] History
+- [x] History: 280 tests on draws 1–2169, none survived correction
+- [x] Confirmation on draws 2170–3099: none of 335 hypotheses passed the rule
 - [x] Physics: 55 tests on draws 1–2169, none survived correction
-- [ ] Popularity
+- [x] Popularity: model built and tested on 5- and 6-hit winners
 - [x] Coverage: 145 pairs sharing two numbers, 5.473649% chance of any prize
 - [ ] Final 126 games
 - [ ] Independent verification

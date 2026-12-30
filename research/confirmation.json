@@ -1,0 +1,1687 @@
+{
+ "range": [
+  2170,
+  3099
+ ],
+ "hypotheses": 335,
+ "p_equal_1": 80,
+ "p_below_0.05": 30,
+ "passing_p_holm_below_0.01": [],
+ "results": [
+  {
+   "id": "history:M2_WEIGHTED_HOT",
+   "p": 0.00010999890001099989,
+   "p_holm": 0.03684963150368496
+  },
+  {
+   "id": "history:M2_SET_HOT6",
+   "p": 0.0002637855044429868,
+   "p_holm": 0.08810435848395759
+  },
+  {
+   "id": "physics:ball_freq_persist",
+   "p": 0.0003332777870354941,
+   "p_holm": 0.11098150308281954
+  },
+  {
+   "id": "history:M2_BET_HOT_ALL",
+   "p": 0.0011075327282463277,
+   "p_holm": 0.36770086577778077
+  },
+  {
+   "id": "history:WEIGHTED_HOT",
+   "p": 0.0033399666003339967,
+   "p_holm": 1
+  },
+  {
+   "id": "history:NUM_10",
+   "p": 0.0034714885630679833,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_NUM_10",
+   "p": 0.0034714885630679833,
+   "p_holm": 1
+  },
+  {
+   "id": "history:NUM_12",
+   "p": 0.0054990231440823325,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_NUM_12",
+   "p": 0.0054990231440823325,
+   "p_holm": 1
+  },
+  {
+   "id": "history:SET_COLD6",
+   "p": 0.005806886110446748,
+   "p_holm": 1
+  },
+  {
+   "id": "history:NUM_26",
+   "p": 0.010540274539931508,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_NUM_26",
+   "p": 0.010540274539931508,
+   "p_holm": 1
+  },
+  {
+   "id": "history:NUM_38",
+   "p": 0.014343320419701969,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_NUM_38",
+   "p": 0.014343320419701969,
+   "p_holm": 1
+  },
+  {
+   "id": "physics:ball_freq_chi2",
+   "p": 0.017663722712881188,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_FREQ_CHI2",
+   "p": 0.01792982070179298,
+   "p_holm": 1
+  },
+  {
+   "id": "history:FREQ_CHI2",
+   "p": 0.018069819301806983,
+   "p_holm": 1
+  },
+  {
+   "id": "history:CITY_OVERLAP",
+   "p": 0.018069819301806983,
+   "p_holm": 1
+  },
+  {
+   "id": "history:NUM_21",
+   "p": 0.019121826950849716,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_NUM_21",
+   "p": 0.019121826950849716,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_SPLIT_HALF",
+   "p": 0.02038979610203898,
+   "p_holm": 1
+  },
+  {
+   "id": "history:SPLIT_HALF",
+   "p": 0.02072979270207298,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_SET_COLD6",
+   "p": 0.022855252864112448,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_TENS_CHI2",
+   "p": 0.023169768302316977,
+   "p_holm": 1
+  },
+  {
+   "id": "history:TENS_CHI2",
+   "p": 0.023539764602353977,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_PAIR_CHI2",
+   "p": 0.036289637103628966,
+   "p_holm": 1
+  },
+  {
+   "id": "history:PAIR_CHI2",
+   "p": 0.03652963470365296,
+   "p_holm": 1
+  },
+  {
+   "id": "history:NUM_11",
+   "p": 0.04753278974564848,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_NUM_11",
+   "p": 0.04753278974564848,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_NUM_46",
+   "p": 0.04753278974564848,
+   "p_holm": 1
+  },
+  {
+   "id": "history:GAP_MAX",
+   "p": 0.05443945560544394,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_GAP_MAX",
+   "p": 0.055749442505574946,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_PAIR_TOP",
+   "p": 0.057463126069969915,
+   "p_holm": 1
+  },
+  {
+   "id": "history:SUM_VAR",
+   "p": 0.06178938210617894,
+   "p_holm": 1
+  },
+  {
+   "id": "history:NUM_53",
+   "p": 0.07215990026026771,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_NUM_53",
+   "p": 0.07215990026026771,
+   "p_holm": 1
+  },
+  {
+   "id": "history:FREQ_ESPACO",
+   "p": 0.08224917750822491,
+   "p_holm": 1
+  },
+  {
+   "id": "history:NUM_31",
+   "p": 0.0837646836989089,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_NUM_31",
+   "p": 0.0837646836989089,
+   "p_holm": 1
+  },
+  {
+   "id": "history:NUM_27",
+   "p": 0.08774517084580875,
+   "p_holm": 1
+  },
+  {
+   "id": "history:NUM_30",
+   "p": 0.08774517084580875,
+   "p_holm": 1
+  },
+  {
+   "id": "history:NUM_35",
+   "p": 0.08774517084580875,
+   "p_holm": 1
+  },
+  {
+   "id": "history:NUM_37",
+   "p": 0.08774517084580875,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_NUM_27",
+   "p": 0.08774517084580875,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_NUM_30",
+   "p": 0.08774517084580875,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_NUM_35",
+   "p": 0.08774517084580875,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_NUM_37",
+   "p": 0.08774517084580875,
+   "p_holm": 1
+  },
+  {
+   "id": "history:NUM_15",
+   "p": 0.10269342748902496,
+   "p_holm": 1
+  },
+  {
+   "id": "history:NUM_55",
+   "p": 0.10269342748902496,
+   "p_holm": 1
+  },
+  {
+   "id": "history:NUM_59",
+   "p": 0.10269342748902496,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_NUM_15",
+   "p": 0.10269342748902496,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_NUM_50",
+   "p": 0.10269342748902496,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_NUM_55",
+   "p": 0.10269342748902496,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_NUM_59",
+   "p": 0.10269342748902496,
+   "p_holm": 1
+  },
+  {
+   "id": "history:NUM_32",
+   "p": 0.10576741101381683,
+   "p_holm": 1
+  },
+  {
+   "id": "history:NUM_43",
+   "p": 0.10576741101381683,
+   "p_holm": 1
+  },
+  {
+   "id": "history:LOW_MEAN",
+   "p": 0.11172393152941437,
+   "p_holm": 1
+  },
+  {
+   "id": "physics:previous_draw",
+   "p": 0.14780869855024162,
+   "p_holm": 1
+  },
+  {
+   "id": "history:SET_HOT6_ESPACO",
+   "p": 0.15551355140759932,
+   "p_holm": 1
+  },
+  {
+   "id": "history:REPEAT_LAG1",
+   "p": 0.15795199040408417,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_REPEAT_LAG1",
+   "p": 0.15795199040408417,
+   "p_holm": 1
+  },
+  {
+   "id": "history:LAG_TOP",
+   "p": 0.15796604773398365,
+   "p_holm": 1
+  },
+  {
+   "id": "history:SET_HOT6",
+   "p": 0.15796604773398365,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_LAG_TOP",
+   "p": 0.15796604773398365,
+   "p_holm": 1
+  },
+  {
+   "id": "history:NUM_17",
+   "p": 0.17584875715699633,
+   "p_holm": 1
+  },
+  {
+   "id": "history:BET_HOT_100",
+   "p": 0.1812885603328075,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_BET_HOT_100",
+   "p": 0.1812885603328075,
+   "p_holm": 1
+  },
+  {
+   "id": "physics:colour_tens",
+   "p": 0.18263622729545076,
+   "p_holm": 1
+  },
+  {
+   "id": "physics:colour_units",
+   "p": 0.19646725545742377,
+   "p_holm": 1
+  },
+  {
+   "id": "history:NUM_44",
+   "p": 0.2047800886390356,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_NUM_44",
+   "p": 0.2047800886390356,
+   "p_holm": 1
+  },
+  {
+   "id": "history:BET_HOT_500",
+   "p": 0.20668062109377983,
+   "p_holm": 1
+  },
+  {
+   "id": "history:BET_HOT_ALL",
+   "p": 0.20668062109377983,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_BET_HOT_500",
+   "p": 0.20668062109377983,
+   "p_holm": 1
+  },
+  {
+   "id": "history:NUM_03",
+   "p": 0.20751274105504464,
+   "p_holm": 1
+  },
+  {
+   "id": "history:NUM_07",
+   "p": 0.20751274105504464,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_NUM_03",
+   "p": 0.20751274105504464,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_NUM_07",
+   "p": 0.20751274105504464,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_NUM_08",
+   "p": 0.20751274105504464,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_NUM_29",
+   "p": 0.20751274105504464,
+   "p_holm": 1
+  },
+  {
+   "id": "history:NUM_01",
+   "p": 0.24095030752738297,
+   "p_holm": 1
+  },
+  {
+   "id": "history:NUM_40",
+   "p": 0.24095030752738297,
+   "p_holm": 1
+  },
+  {
+   "id": "history:NUM_47",
+   "p": 0.24095030752738297,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_NUM_47",
+   "p": 0.24095030752738297,
+   "p_holm": 1
+  },
+  {
+   "id": "physics:single_season",
+   "p": 0.24379270121646393,
+   "p_holm": 1
+  },
+  {
+   "id": "history:CONSECUTIVE",
+   "p": 0.25000749992500076,
+   "p_holm": 1
+  },
+  {
+   "id": "physics:single_moon_phase",
+   "p": 0.2576237293784369,
+   "p_holm": 1
+  },
+  {
+   "id": "physics:single_kp_sum_prev7",
+   "p": 0.26062322946175637,
+   "p_holm": 1
+  },
+  {
+   "id": "history:NUM_16",
+   "p": 0.2707810492019064,
+   "p_holm": 1
+  },
+  {
+   "id": "history:NUM_34",
+   "p": 0.2707810492019064,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_NUM_34",
+   "p": 0.2707810492019064,
+   "p_holm": 1
+  },
+  {
+   "id": "history:BET_HOT_50",
+   "p": 0.29457844956141005,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_BET_HOT_50",
+   "p": 0.29457844956141005,
+   "p_holm": 1
+  },
+  {
+   "id": "history:NUM_33",
+   "p": 0.3075304341973548,
+   "p_holm": 1
+  },
+  {
+   "id": "history:NUM_45",
+   "p": 0.31535630149941457,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_LOW_DIST",
+   "p": 0.31888681113188866,
+   "p_holm": 1
+  },
+  {
+   "id": "history:LOW_DIST",
+   "p": 0.3203467965320347,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_OVERDUE_20",
+   "p": 0.32122678773212265,
+   "p_holm": 1
+  },
+  {
+   "id": "history:OVERDUE_20",
+   "p": 0.3222667773322267,
+   "p_holm": 1
+  },
+  {
+   "id": "history:NUM_28",
+   "p": 0.3464415477219481,
+   "p_holm": 1
+  },
+  {
+   "id": "history:NUM_56",
+   "p": 0.3464415477219481,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_NUM_28",
+   "p": 0.3464415477219481,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_NUM_56",
+   "p": 0.3464415477219481,
+   "p_holm": 1
+  },
+  {
+   "id": "history:NUM_58",
+   "p": 0.3556834315450459,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_NUM_58",
+   "p": 0.3556834315450459,
+   "p_holm": 1
+  },
+  {
+   "id": "history:ORDER_TREND",
+   "p": 0.36854631453685466,
+   "p_holm": 1
+  },
+  {
+   "id": "physics:single_Ap_prev7",
+   "p": 0.37343776037327114,
+   "p_holm": 1
+  },
+  {
+   "id": "history:NUM_36",
+   "p": 0.3871722456919347,
+   "p_holm": 1
+  },
+  {
+   "id": "history:NUM_42",
+   "p": 0.3871722456919347,
+   "p_holm": 1
+  },
+  {
+   "id": "history:NUM_49",
+   "p": 0.3871722456919347,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_NUM_36",
+   "p": 0.3871722456919347,
+   "p_holm": 1
+  },
+  {
+   "id": "physics:load_first_ball",
+   "p": 0.39626728878520245,
+   "p_holm": 1
+  },
+  {
+   "id": "history:NUM_22",
+   "p": 0.39755394558007956,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_NUM_22",
+   "p": 0.39755394558007956,
+   "p_holm": 1
+  },
+  {
+   "id": "physics:single_sunspot_prev7",
+   "p": 0.4285952341276454,
+   "p_holm": 1
+  },
+  {
+   "id": "history:NUM_41",
+   "p": 0.42931754275309564,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_NUM_39",
+   "p": 0.42931754275309564,
+   "p_holm": 1
+  },
+  {
+   "id": "history:REPEAT_FIRST_BALL",
+   "p": 0.4404980625390411,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_REPEAT_FIRST_BALL",
+   "p": 0.4404980625390411,
+   "p_holm": 1
+  },
+  {
+   "id": "history:BET_COLD_100",
+   "p": 0.470073489090693,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_BET_COLD_100",
+   "p": 0.470073489090693,
+   "p_holm": 1
+  },
+  {
+   "id": "history:NUM_05",
+   "p": 0.47242068747473726,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_NUM_05",
+   "p": 0.47242068747473726,
+   "p_holm": 1
+  },
+  {
+   "id": "history:NUM_19",
+   "p": 0.48401269312919326,
+   "p_holm": 1
+  },
+  {
+   "id": "history:NUM_20",
+   "p": 0.48401269312919326,
+   "p_holm": 1
+  },
+  {
+   "id": "history:NUM_48",
+   "p": 0.48401269312919326,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_NUM_20",
+   "p": 0.48401269312919326,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_NUM_48",
+   "p": 0.48401269312919326,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_SUM_SERIAL",
+   "p": 0.4998550014499855,
+   "p_holm": 1
+  },
+  {
+   "id": "history:SUM_SERIAL",
+   "p": 0.5004149958500415,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_NEIGHBOUR_LAG1",
+   "p": 0.5322646773532265,
+   "p_holm": 1
+  },
+  {
+   "id": "history:NEIGHBOUR_LAG1",
+   "p": 0.5335246647533525,
+   "p_holm": 1
+  },
+  {
+   "id": "physics:single_F107obs_prev7",
+   "p": 0.5419096817197134,
+   "p_holm": 1
+  },
+  {
+   "id": "physics:ink_mass",
+   "p": 0.5427428761873021,
+   "p_holm": 1
+  },
+  {
+   "id": "history:REPEAT_LAG2",
+   "p": 0.548424551485815,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_REPEAT_LAG2",
+   "p": 0.548424551485815,
+   "p_holm": 1
+  },
+  {
+   "id": "history:ODD_MEAN",
+   "p": 0.5501090130362193,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_ODD_MEAN",
+   "p": 0.5501090130362193,
+   "p_holm": 1
+  },
+  {
+   "id": "history:GAP_CHI2",
+   "p": 0.5529744702552974,
+   "p_holm": 1
+  },
+  {
+   "id": "physics:single_moon_distance",
+   "p": 0.5532411264789202,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_GAP_CHI2",
+   "p": 0.5569044309556904,
+   "p_holm": 1
+  },
+  {
+   "id": "history:NUM_06",
+   "p": 0.5595019374609128,
+   "p_holm": 1
+  },
+  {
+   "id": "history:NUM_13",
+   "p": 0.5595019374609128,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_NUM_06",
+   "p": 0.5595019374609128,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_NUM_13",
+   "p": 0.5595019374609128,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_NUM_19",
+   "p": 0.5595019374609128,
+   "p_holm": 1
+  },
+  {
+   "id": "physics:single_wear_time",
+   "p": 0.5785702382936178,
+   "p_holm": 1
+  },
+  {
+   "id": "physics:single_F107obs_lag1",
+   "p": 0.579070154974171,
+   "p_holm": 1
+  },
+  {
+   "id": "physics:single_sunspot_lag1",
+   "p": 0.5792367938676887,
+   "p_holm": 1
+  },
+  {
+   "id": "physics:single_F107obs_day0",
+   "p": 0.5829028495250792,
+   "p_holm": 1
+  },
+  {
+   "id": "history:SET_HOT6_FIXED",
+   "p": 0.5984464896374895,
+   "p_holm": 1
+  },
+  {
+   "id": "history:BET_COLD_250",
+   "p": 0.5993714192449845,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_BET_COLD_250",
+   "p": 0.5993714192449845,
+   "p_holm": 1
+  },
+  {
+   "id": "history:NUM_04",
+   "p": 0.6024460544199204,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_NUM_04",
+   "p": 0.6024460544199204,
+   "p_holm": 1
+  },
+  {
+   "id": "history:NUM_39",
+   "p": 0.6128277543080654,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_NUM_41",
+   "p": 0.6128277543080654,
+   "p_holm": 1
+  },
+  {
+   "id": "physics:extraction_order",
+   "p": 0.6308948508581903,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_ORDER_TREND",
+   "p": 0.6311436885631143,
+   "p_holm": 1
+  },
+  {
+   "id": "physics:single_sunspot_day0",
+   "p": 0.6382269621729711,
+   "p_holm": 1
+  },
+  {
+   "id": "history:UNITS_CHI2",
+   "p": 0.6427635723642764,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_UNITS_CHI2",
+   "p": 0.6459335406645934,
+   "p_holm": 1
+  },
+  {
+   "id": "history:LAST_CHI2",
+   "p": 0.6491635083649163,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_LAST_CHI2",
+   "p": 0.6508634913650864,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_NUM_42",
+   "p": 0.653558452278052,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_NUM_49",
+   "p": 0.653558452278052,
+   "p_holm": 1
+  },
+  {
+   "id": "history:SUM_MEAN",
+   "p": 0.6584934150658494,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_SUM_MEAN",
+   "p": 0.6619633803661963,
+   "p_holm": 1
+  },
+  {
+   "id": "history:OVERDUE_30",
+   "p": 0.6648233517664823,
+   "p_holm": 1
+  },
+  {
+   "id": "physics:single_kp_sum_lag1",
+   "p": 0.6653891018163639,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_OVERDUE_30",
+   "p": 0.6671733282667174,
+   "p_holm": 1
+  },
+  {
+   "id": "physics:load_trend",
+   "p": 0.6682219630061657,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_ODD_DIST",
+   "p": 0.6747032529674704,
+   "p_holm": 1
+  },
+  {
+   "id": "physics:single_kp_sum_day0",
+   "p": 0.6747208798533578,
+   "p_holm": 1
+  },
+  {
+   "id": "history:ODD_DIST",
+   "p": 0.6769432305676943,
+   "p_holm": 1
+  },
+  {
+   "id": "history:FIRST_CHI2",
+   "p": 0.6831631683683164,
+   "p_holm": 1
+  },
+  {
+   "id": "history:FIRST_TOP",
+   "p": 0.6847877960131146,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_FIRST_TOP",
+   "p": 0.6847877960131146,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_FIRST_CHI2",
+   "p": 0.6859831401685983,
+   "p_holm": 1
+  },
+  {
+   "id": "history:NUM_23",
+   "p": 0.7230071559430464,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_NUM_23",
+   "p": 0.7230071559430464,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_NUM_45",
+   "p": 0.7230071559430464,
+   "p_holm": 1
+  },
+  {
+   "id": "history:ORDER_STEP",
+   "p": 0.7276427235727643,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_ORDER_STEP",
+   "p": 0.7292027079729203,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_NUM_33",
+   "p": 0.7292189507980936,
+   "p_holm": 1
+  },
+  {
+   "id": "physics:single_Ap_lag1",
+   "p": 0.7323779370104982,
+   "p_holm": 1
+  },
+  {
+   "id": "history:BET_COLD_10",
+   "p": 0.7496966519468999,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_BET_COLD_10",
+   "p": 0.7496966519468999,
+   "p_holm": 1
+  },
+  {
+   "id": "history:NUM_02",
+   "p": 0.759049692472617,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_NUM_02",
+   "p": 0.759049692472617,
+   "p_holm": 1
+  },
+  {
+   "id": "physics:load_adjacent",
+   "p": 0.761539743376104,
+   "p_holm": 1
+  },
+  {
+   "id": "history:NUM_57",
+   "p": 0.7635348748342478,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_NUM_16",
+   "p": 0.7635348748342478,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_NUM_57",
+   "p": 0.7635348748342478,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_CONSECUTIVE",
+   "p": 0.7662023379766202,
+   "p_holm": 1
+  },
+  {
+   "id": "history:BET_HOT_10",
+   "p": 0.7786155267320496,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_BET_HOT_10",
+   "p": 0.7786155267320496,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_NUM_01",
+   "p": 0.7924872589449554,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_NUM_40",
+   "p": 0.7924872589449554,
+   "p_holm": 1
+  },
+  {
+   "id": "history:NUM_60",
+   "p": 0.7952199113609644,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_NUM_60",
+   "p": 0.7952199113609644,
+   "p_holm": 1
+  },
+  {
+   "id": "history:PAIR_TOP",
+   "p": 0.7988251901463009,
+   "p_holm": 1
+  },
+  {
+   "id": "history:BET_HOT_250",
+   "p": 0.8055487563876463,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_BET_HOT_250",
+   "p": 0.8055487563876463,
+   "p_holm": 1
+  },
+  {
+   "id": "history:ERA_CHI2",
+   "p": 0.8221417785822142,
+   "p_holm": 1
+  },
+  {
+   "id": "history:NUM_08",
+   "p": 0.8231152784119269,
+   "p_holm": 1
+  },
+  {
+   "id": "history:NUM_29",
+   "p": 0.8231152784119269,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_ERA_CHI2",
+   "p": 0.8237717622823771,
+   "p_holm": 1
+  },
+  {
+   "id": "history:BET_OVERDUE",
+   "p": 0.8304099975003163,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_BET_OVERDUE",
+   "p": 0.8304099975003163,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_NUM_17",
+   "p": 0.8502776848894205,
+   "p_holm": 1
+  },
+  {
+   "id": "history:NUM_52",
+   "p": 0.8508108279299319,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_NUM_52",
+   "p": 0.8508108279299319,
+   "p_holm": 1
+  },
+  {
+   "id": "history:REPEAT_LAG3",
+   "p": 0.8529141413695537,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_REPEAT_LAG3",
+   "p": 0.8529141413695537,
+   "p_holm": 1
+  },
+  {
+   "id": "history:REPEAT_SAME_STAY",
+   "p": 0.8531543133875129,
+   "p_holm": 1
+  },
+  {
+   "id": "history:BET_HOT_25",
+   "p": 0.8923060353379594,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_BET_HOT_25",
+   "p": 0.8923060353379594,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_LOW_MEAN",
+   "p": 0.8935073615214956,
+   "p_holm": 1
+  },
+  {
+   "id": "history:NUM_14",
+   "p": 0.8942325889861832,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_NUM_14",
+   "p": 0.8942325889861832,
+   "p_holm": 1
+  },
+  {
+   "id": "history:POSITION_CHI2",
+   "p": 0.9043709562904371,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_POSITION_CHI2",
+   "p": 0.9065809341906581,
+   "p_holm": 1
+  },
+  {
+   "id": "history:NUM_25",
+   "p": 0.9122548291541912,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_NUM_25",
+   "p": 0.9122548291541912,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_NUM_32",
+   "p": 0.9122548291541912,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_NUM_43",
+   "p": 0.9122548291541912,
+   "p_holm": 1
+  },
+  {
+   "id": "history:NUM_50",
+   "p": 0.9162353163010911,
+   "p_holm": 1
+  },
+  {
+   "id": "history:NUM_51",
+   "p": 0.9162353163010911,
+   "p_holm": 1
+  },
+  {
+   "id": "history:NUM_54",
+   "p": 0.9162353163010911,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_NUM_51",
+   "p": 0.9162353163010911,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_NUM_54",
+   "p": 0.9162353163010911,
+   "p_holm": 1
+  },
+  {
+   "id": "history:VENUE_CHI2",
+   "p": 0.9217407825921741,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_BET_COLD_ALL",
+   "p": 0.9233677462842582,
+   "p_holm": 1
+  },
+  {
+   "id": "physics:load_edges",
+   "p": 0.9240126645559074,
+   "p_holm": 1
+  },
+  {
+   "id": "history:NUM_09",
+   "p": 0.9278400997397322,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_NUM_09",
+   "p": 0.9278400997397322,
+   "p_holm": 1
+  },
+  {
+   "id": "history:BET_COLD_500",
+   "p": 0.9299552231511367,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_BET_COLD_500",
+   "p": 0.9299552231511367,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_TREND_CHI2",
+   "p": 0.9342106578934211,
+   "p_holm": 1
+  },
+  {
+   "id": "history:TREND_CHI2",
+   "p": 0.935560644393556,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_SUM_VAR",
+   "p": 0.9388606113938861,
+   "p_holm": 1
+  },
+  {
+   "id": "history:BET_COLD_25",
+   "p": 0.9566101234582498,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_BET_COLD_25",
+   "p": 0.9566101234582498,
+   "p_holm": 1
+  },
+  {
+   "id": "history:NUM_46",
+   "p": 0.9619285285190996,
+   "p_holm": 1
+  },
+  {
+   "id": "history:FREQ_FIXED",
+   "p": 0.963630363696363,
+   "p_holm": 1
+  },
+  {
+   "id": "history:NUM_24",
+   "p": 0.9670997572114826,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_NUM_24",
+   "p": 0.9670997572114826,
+   "p_holm": 1
+  },
+  {
+   "id": "physics:single_tide_strength",
+   "p": 0.9731711381436428,
+   "p_holm": 1
+  },
+  {
+   "id": "history:NUM_18",
+   "p": 0.9808781730491503,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_NUM_18",
+   "p": 0.9808781730491503,
+   "p_holm": 1
+  },
+  {
+   "id": "history:BET_COLD_ALL",
+   "p": 0.9818430837039106,
+   "p_holm": 1
+  },
+  {
+   "id": "history:BET_COLD_50",
+   "p": 0.9873434988378094,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M2_BET_COLD_50",
+   "p": 0.9873434988378094,
+   "p_holm": 1
+  },
+  {
+   "id": "physics:single_Ap_day0",
+   "p": 0.9913347775370771,
+   "p_holm": 1
+  },
+  {
+   "id": "history:FREQ_TRUCK",
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "id": "history:SET_HOT6_TRUCK",
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M1_FREQ_CHI2",
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M1_SPLIT_HALF",
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M1_FIRST_CHI2",
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M1_LAST_CHI2",
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M1_POSITION_CHI2",
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M1_ORDER_TREND",
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M1_ORDER_STEP",
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M1_TENS_CHI2",
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M1_UNITS_CHI2",
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M1_PAIR_CHI2",
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M1_CONSECUTIVE",
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M1_GAP_CHI2",
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M1_GAP_MAX",
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M1_ERA_CHI2",
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M1_TREND_CHI2",
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M1_SUM_MEAN",
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M1_SUM_VAR",
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M1_SUM_SERIAL",
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M1_ODD_DIST",
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M1_LOW_DIST",
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M1_REPEAT_LAG1",
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M1_REPEAT_LAG2",
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M1_REPEAT_LAG3",
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M1_REPEAT_FIRST_BALL",
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M1_ODD_MEAN",
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M1_LOW_MEAN",
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M1_NEIGHBOUR_LAG1",
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M1_OVERDUE_20",
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M1_OVERDUE_30",
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M1_LAG_TOP",
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M1_SET_HOT6",
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M1_SET_COLD6",
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M1_PAIR_TOP",
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M1_FIRST_TOP",
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M1_WEIGHTED_HOT",
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M1_BET_HOT_10",
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M1_BET_HOT_25",
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M1_BET_HOT_50",
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M1_BET_HOT_100",
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M1_BET_HOT_250",
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M1_BET_HOT_500",
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M1_BET_HOT_ALL",
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M1_BET_COLD_10",
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M1_BET_COLD_25",
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M1_BET_COLD_50",
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M1_BET_COLD_100",
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M1_BET_COLD_250",
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M1_BET_COLD_500",
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M1_BET_COLD_ALL",
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "id": "history:M1_BET_OVERDUE",
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "id": "history:MACHINE_CHI2",
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "id": "physics:single_venue_truck",
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "id": "physics:single_venue_latitude",
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "id": "physics:single_venue_region",
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "id": "physics:drum_tens",
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "id": "physics:drum_units",
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "id": "physics:drum_tens_repeat",
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "id": "physics:drum_units_repeat",
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "id": "physics:drums_kp_sum_day0",
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "id": "physics:drums_kp_sum_lag1",
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "id": "physics:drums_kp_sum_prev7",
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "id": "physics:drums_Ap_day0",
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "id": "physics:drums_Ap_lag1",
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "id": "physics:drums_Ap_prev7",
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "id": "physics:drums_sunspot_day0",
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "id": "physics:drums_sunspot_lag1",
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "id": "physics:drums_sunspot_prev7",
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "id": "physics:drums_F107obs_day0",
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "id": "physics:drums_F107obs_lag1",
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "id": "physics:drums_F107obs_prev7",
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "id": "physics:drums_moon_phase",
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "id": "physics:drums_moon_distance",
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "id": "physics:drums_tide_strength",
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "id": "physics:drums_season",
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "id": "physics:drums_wear_time",
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "id": "physics:drums_venue_truck",
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "id": "physics:drums_venue_latitude",
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "id": "physics:drums_venue_region",
+   "p": 1.0,
+   "p_holm": 1
+  }
+ ]
+}
