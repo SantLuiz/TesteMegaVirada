@@ -1,0 +1,1962 @@
+[
+ {
+  "id": "FREQ_CHI2",
+  "claim": "Some numbers are drawn more often than others",
+  "statistic": "chi-square of 60 counts, simulated null",
+  "direction": "+ (higher than fair)",
+  "discovery_p": 0.188654
+ },
+ {
+  "id": "SPLIT_HALF",
+  "claim": "Numbers hot in the first half stay hot in the second",
+  "statistic": "correlation of counts between halves of the range",
+  "direction": "+ (higher than fair)",
+  "discovery_p": 0.476102
+ },
+ {
+  "id": "FIRST_CHI2",
+  "claim": "The first ball is not uniform",
+  "statistic": "chi-square of first-ball counts",
+  "direction": "+ (higher than fair)",
+  "discovery_p": 0.322112
+ },
+ {
+  "id": "LAST_CHI2",
+  "claim": "The sixth ball is not uniform",
+  "statistic": "chi-square of sixth-ball counts",
+  "direction": "+ (higher than fair)",
+  "discovery_p": 0.941271
+ },
+ {
+  "id": "POSITION_CHI2",
+  "claim": "Some numbers prefer certain draw positions",
+  "statistic": "chi-square of number x position, given each number's total",
+  "direction": "+ (higher than fair)",
+  "discovery_p": 0.918805
+ },
+ {
+  "id": "ORDER_TREND",
+  "claim": "Number size is related to draw position",
+  "statistic": "sum of (position - mean) x number",
+  "direction": "- (lower than fair)",
+  "discovery_p": 0.777148
+ },
+ {
+  "id": "ORDER_STEP",
+  "claim": "Balls drawn one after another are closer or further apart than chance",
+  "statistic": "sum of |difference| between successive balls",
+  "direction": "- (lower than fair)",
+  "discovery_p": 0.908339
+ },
+ {
+  "id": "TENS_CHI2",
+  "claim": "Tens digits are not uniform (60 counted as 00)",
+  "statistic": "chi-square of 6 tens digits",
+  "direction": "+ (higher than fair)",
+  "discovery_p": 0.713552
+ },
+ {
+  "id": "UNITS_CHI2",
+  "claim": "Units digits are not uniform",
+  "statistic": "chi-square of 10 units digits",
+  "direction": "+ (higher than fair)",
+  "discovery_p": 0.273715
+ },
+ {
+  "id": "PAIR_CHI2",
+  "claim": "Some pairs come together more often than others",
+  "statistic": "chi-square of 1,770 pair counts",
+  "direction": "+ (higher than fair)",
+  "discovery_p": 0.348043
+ },
+ {
+  "id": "CONSECUTIVE",
+  "claim": "Consecutive numbers in one draw are not at the fair rate",
+  "statistic": "count of adjacent-number pairs",
+  "direction": "- (lower than fair)",
+  "discovery_p": 0.845677
+ },
+ {
+  "id": "GAP_CHI2",
+  "claim": "Waiting times between appearances are not geometric",
+  "statistic": "chi-square of gaps in 10 bins",
+  "direction": "+ (higher than fair)",
+  "discovery_p": 0.59596
+ },
+ {
+  "id": "GAP_MAX",
+  "claim": "Some number stays away unusually long",
+  "statistic": "longest gap between appearances",
+  "direction": "+ (higher than fair)",
+  "discovery_p": 0.695287
+ },
+ {
+  "id": "ERA_CHI2",
+  "claim": "Number frequencies change between eras",
+  "statistic": "chi-square of number x 5 equal eras",
+  "direction": "+ (higher than fair)",
+  "discovery_p": 0.021399
+ },
+ {
+  "id": "TREND_CHI2",
+  "claim": "Number frequencies drift steadily with time",
+  "statistic": "sum of squared linear time trends",
+  "direction": "+ (higher than fair)",
+  "discovery_p": 0.186188
+ },
+ {
+  "id": "VENUE_CHI2",
+  "claim": "Number frequencies differ between venue types",
+  "statistic": "chi-square of number x (truck, auditorium/studio, Espaco Loterias)",
+  "direction": "+ (higher than fair)",
+  "discovery_p": 0.141657
+ },
+ {
+  "id": "CITY_OVERLAP",
+  "claim": "Draws in the same city share numbers more than chance",
+  "statistic": "total overlap over all same-city pairs of draws",
+  "direction": "+ (higher than fair)",
+  "discovery_p": 0.447237
+ },
+ {
+  "id": "SUM_MEAN",
+  "claim": "The mean sum of the six numbers is not 183",
+  "statistic": "total of all sums",
+  "direction": "- (lower than fair)",
+  "discovery_p": 0.891941
+ },
+ {
+  "id": "SUM_VAR",
+  "claim": "The spread of the sums is not the fair one",
+  "statistic": "sum of (sum - 183)^2",
+  "direction": "- (lower than fair)",
+  "discovery_p": 0.621425
+ },
+ {
+  "id": "SUM_SERIAL",
+  "claim": "The sum of a draw is related to the previous sum",
+  "statistic": "lag-1 autocovariance of sums",
+  "direction": "- (lower than fair)",
+  "discovery_p": 0.143324
+ },
+ {
+  "id": "ODD_DIST",
+  "claim": "The split into odd and even is not the fair one",
+  "statistic": "chi-square of odd count 0-6",
+  "direction": "+ (higher than fair)",
+  "discovery_p": 0.084661
+ },
+ {
+  "id": "LOW_DIST",
+  "claim": "The split into low (1-30) and high is not the fair one",
+  "statistic": "chi-square of low count 0-6",
+  "direction": "+ (higher than fair)",
+  "discovery_p": 0.651357
+ },
+ {
+  "id": "FREQ_TRUCK",
+  "claim": "Some numbers are drawn more often in the lottery truck",
+  "statistic": "chi-square of 60 counts, that venue type only",
+  "direction": "+ (higher than fair)",
+  "discovery_p": 0.421105
+ },
+ {
+  "id": "FREQ_FIXED",
+  "claim": "Some numbers are drawn more often in auditoriums and TV studios",
+  "statistic": "chi-square of 60 counts, that venue type only",
+  "direction": "+ (higher than fair)",
+  "discovery_p": 0.019132
+ },
+ {
+  "id": "FREQ_ESPACO",
+  "claim": "Some numbers are drawn more often in Espaco Loterias Caixa",
+  "statistic": "chi-square of 60 counts, that venue type only",
+  "direction": "+ (higher than fair)",
+  "discovery_p": 0.480768
+ },
+ {
+  "id": "REPEAT_LAG1",
+  "claim": "Numbers of the previous draw repeat at an unfair rate",
+  "statistic": "total hits on the set fixed before each draw, exact hypergeometric null",
+  "direction": "- (fewer hits than fair)",
+  "discovery_p": 0.267107
+ },
+ {
+  "id": "REPEAT_LAG2",
+  "claim": "Numbers from two draws ago repeat at an unfair rate",
+  "statistic": "total hits on the set fixed before each draw, exact hypergeometric null",
+  "direction": "- (fewer hits than fair)",
+  "discovery_p": 0.380921
+ },
+ {
+  "id": "REPEAT_LAG3",
+  "claim": "Numbers from three draws ago repeat at an unfair rate",
+  "statistic": "total hits on the set fixed before each draw, exact hypergeometric null",
+  "direction": "- (fewer hits than fair)",
+  "discovery_p": 0.713692
+ },
+ {
+  "id": "REPEAT_SAME_STAY",
+  "claim": "Numbers repeat between consecutive draws in the same city",
+  "statistic": "total hits on the set fixed before each draw, exact hypergeometric null",
+  "direction": "+ (more hits than fair)",
+  "discovery_p": 0.689347
+ },
+ {
+  "id": "REPEAT_FIRST_BALL",
+  "claim": "The first ball of a draw returns in the next draw at an unfair rate",
+  "statistic": "total hits on the set fixed before each draw, exact hypergeometric null",
+  "direction": "- (fewer hits than fair)",
+  "discovery_p": 0.420419
+ },
+ {
+  "id": "ODD_MEAN",
+  "claim": "Odd numbers are not drawn half of the time",
+  "statistic": "total hits on the set fixed before each draw, exact hypergeometric null",
+  "direction": "- (fewer hits than fair)",
+  "discovery_p": 0.354739
+ },
+ {
+  "id": "LOW_MEAN",
+  "claim": "Numbers 1-30 are not drawn half of the time",
+  "statistic": "total hits on the set fixed before each draw, exact hypergeometric null",
+  "direction": "- (fewer hits than fair)",
+  "discovery_p": 0.56377
+ },
+ {
+  "id": "NEIGHBOUR_LAG1",
+  "claim": "Numbers next to the previous draw's numbers come at an unfair rate",
+  "statistic": "standardised hits on the set fixed before each draw, simulated null",
+  "direction": "+ (more hits than fair)",
+  "discovery_p": 0.133458
+ },
+ {
+  "id": "OVERDUE_20",
+  "claim": "Numbers absent for 20 or more draws are due",
+  "statistic": "standardised hits on the set fixed before each draw, simulated null",
+  "direction": "+ (more hits than fair)",
+  "discovery_p": 0.748617
+ },
+ {
+  "id": "OVERDUE_30",
+  "claim": "Numbers absent for 30 or more draws are due",
+  "statistic": "standardised hits on the set fixed before each draw, simulated null",
+  "direction": "+ (more hits than fair)",
+  "discovery_p": 0.881208
+ },
+ {
+  "id": "LAG_TOP",
+  "claim": "Numbers from exactly 47 draws earlier come back too often",
+  "statistic": "overlap at that lag; discovery p adjusted for choosing the largest of lags 1-50, confirmation exact",
+  "direction": "+ (more than 0.6 per draw)",
+  "discovery_p": 0.022932
+ },
+ {
+  "id": "NUM_01",
+  "claim": "Number 1 is cold",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "- (drawn less than 10% of the time)",
+  "discovery_p": 0.984774
+ },
+ {
+  "id": "NUM_02",
+  "claim": "Number 2 is hot",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "+ (drawn more than 10% of the time)",
+  "discovery_p": 0.735577
+ },
+ {
+  "id": "NUM_03",
+  "claim": "Number 3 is cold",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "- (drawn less than 10% of the time)",
+  "discovery_p": 0.238921
+ },
+ {
+  "id": "NUM_04",
+  "claim": "Number 4 is hot",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "+ (drawn more than 10% of the time)",
+  "discovery_p": 0.163281
+ },
+ {
+  "id": "NUM_05",
+  "claim": "Number 5 is hot",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "+ (drawn more than 10% of the time)",
+  "discovery_p": 0.070127
+ },
+ {
+  "id": "NUM_06",
+  "claim": "Number 6 is hot",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "+ (drawn more than 10% of the time)",
+  "discovery_p": 0.581872
+ },
+ {
+  "id": "NUM_07",
+  "claim": "Number 7 is cold",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "- (drawn less than 10% of the time)",
+  "discovery_p": 0.375862
+ },
+ {
+  "id": "NUM_08",
+  "claim": "Number 8 is hot",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "+ (drawn more than 10% of the time)",
+  "discovery_p": 0.901374
+ },
+ {
+  "id": "NUM_09",
+  "claim": "Number 9 is cold",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "- (drawn less than 10% of the time)",
+  "discovery_p": 0.077193
+ },
+ {
+  "id": "NUM_10",
+  "claim": "Number 10 is hot",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "+ (drawn more than 10% of the time)",
+  "discovery_p": 0.043547
+ },
+ {
+  "id": "NUM_11",
+  "claim": "Number 11 is hot",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "+ (drawn more than 10% of the time)",
+  "discovery_p": 1.0
+ },
+ {
+  "id": "NUM_12",
+  "claim": "Number 12 is cold",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "- (drawn less than 10% of the time)",
+  "discovery_p": 0.984774
+ },
+ {
+  "id": "NUM_13",
+  "claim": "Number 13 is hot",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "+ (drawn more than 10% of the time)",
+  "discovery_p": 0.631393
+ },
+ {
+  "id": "NUM_14",
+  "claim": "Number 14 is cold",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "- (drawn less than 10% of the time)",
+  "discovery_p": 0.33785
+ },
+ {
+  "id": "NUM_15",
+  "claim": "Number 15 is cold",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "- (drawn less than 10% of the time)",
+  "discovery_p": 0.122273
+ },
+ {
+  "id": "NUM_16",
+  "claim": "Number 16 is hot",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "+ (drawn more than 10% of the time)",
+  "discovery_p": 0.682694
+ },
+ {
+  "id": "NUM_17",
+  "claim": "Number 17 is hot",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "+ (drawn more than 10% of the time)",
+  "discovery_p": 0.404699
+ },
+ {
+  "id": "NUM_18",
+  "claim": "Number 18 is hot",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "+ (drawn more than 10% of the time)",
+  "discovery_p": 0.845169
+ },
+ {
+  "id": "NUM_19",
+  "claim": "Number 19 is cold",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "- (drawn less than 10% of the time)",
+  "discovery_p": 0.459232
+ },
+ {
+  "id": "NUM_20",
+  "claim": "Number 20 is cold",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "- (drawn less than 10% of the time)",
+  "discovery_p": 0.551781
+ },
+ {
+  "id": "NUM_21",
+  "claim": "Number 21 is cold",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "- (drawn less than 10% of the time)",
+  "discovery_p": 0.038953
+ },
+ {
+  "id": "NUM_22",
+  "claim": "Number 22 is cold",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "- (drawn less than 10% of the time)",
+  "discovery_p": 0.065562
+ },
+ {
+  "id": "NUM_23",
+  "claim": "Number 23 is hot",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "+ (drawn more than 10% of the time)",
+  "discovery_p": 0.14324
+ },
+ {
+  "id": "NUM_24",
+  "claim": "Number 24 is hot",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "+ (drawn more than 10% of the time)",
+  "discovery_p": 0.265105
+ },
+ {
+  "id": "NUM_25",
+  "claim": "Number 25 is cold",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "- (drawn less than 10% of the time)",
+  "discovery_p": 0.26938
+ },
+ {
+  "id": "NUM_26",
+  "claim": "Number 26 is cold",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "- (drawn less than 10% of the time)",
+  "discovery_p": 0.004852
+ },
+ {
+  "id": "NUM_27",
+  "claim": "Number 27 is hot",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "+ (drawn more than 10% of the time)",
+  "discovery_p": 0.445615
+ },
+ {
+  "id": "NUM_28",
+  "claim": "Number 28 is hot",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "+ (drawn more than 10% of the time)",
+  "discovery_p": 0.534308
+ },
+ {
+  "id": "NUM_29",
+  "claim": "Number 29 is hot",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "+ (drawn more than 10% of the time)",
+  "discovery_p": 0.789816
+ },
+ {
+  "id": "NUM_30",
+  "claim": "Number 30 is hot",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "+ (drawn more than 10% of the time)",
+  "discovery_p": 0.534308
+ },
+ {
+  "id": "NUM_31",
+  "claim": "Number 31 is cold",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "- (drawn less than 10% of the time)",
+  "discovery_p": 0.50442
+ },
+ {
+  "id": "NUM_32",
+  "claim": "Number 32 is hot",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "+ (drawn more than 10% of the time)",
+  "discovery_p": 0.735577
+ },
+ {
+  "id": "NUM_33",
+  "claim": "Number 33 is hot",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "+ (drawn more than 10% of the time)",
+  "discovery_p": 0.209682
+ },
+ {
+  "id": "NUM_34",
+  "claim": "Number 34 is hot",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "+ (drawn more than 10% of the time)",
+  "discovery_p": 0.488849
+ },
+ {
+  "id": "NUM_35",
+  "claim": "Number 35 is hot",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "+ (drawn more than 10% of the time)",
+  "discovery_p": 0.789816
+ },
+ {
+  "id": "NUM_36",
+  "claim": "Number 36 is hot",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "+ (drawn more than 10% of the time)",
+  "discovery_p": 0.789816
+ },
+ {
+  "id": "NUM_37",
+  "claim": "Number 37 is hot",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "+ (drawn more than 10% of the time)",
+  "discovery_p": 0.366164
+ },
+ {
+  "id": "NUM_38",
+  "claim": "Number 38 is hot",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "+ (drawn more than 10% of the time)",
+  "discovery_p": 1.0
+ },
+ {
+  "id": "NUM_39",
+  "claim": "Number 39 is cold",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "- (drawn less than 10% of the time)",
+  "discovery_p": 0.375862
+ },
+ {
+  "id": "NUM_40",
+  "claim": "Number 40 is cold",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "- (drawn less than 10% of the time)",
+  "discovery_p": 0.65236
+ },
+ {
+  "id": "NUM_41",
+  "claim": "Number 41 is hot",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "+ (drawn more than 10% of the time)",
+  "discovery_p": 0.789816
+ },
+ {
+  "id": "NUM_42",
+  "claim": "Number 42 is hot",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "+ (drawn more than 10% of the time)",
+  "discovery_p": 0.33005
+ },
+ {
+  "id": "NUM_43",
+  "claim": "Number 43 is hot",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "+ (drawn more than 10% of the time)",
+  "discovery_p": 0.631393
+ },
+ {
+  "id": "NUM_44",
+  "claim": "Number 44 is hot",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "+ (drawn more than 10% of the time)",
+  "discovery_p": 0.534308
+ },
+ {
+  "id": "NUM_45",
+  "claim": "Number 45 is cold",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "- (drawn less than 10% of the time)",
+  "discovery_p": 0.759387
+ },
+ {
+  "id": "NUM_46",
+  "claim": "Number 46 is cold",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "- (drawn less than 10% of the time)",
+  "discovery_p": 0.814724
+ },
+ {
+  "id": "NUM_47",
+  "claim": "Number 47 is cold",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "- (drawn less than 10% of the time)",
+  "discovery_p": 0.65236
+ },
+ {
+  "id": "NUM_48",
+  "claim": "Number 48 is cold",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "- (drawn less than 10% of the time)",
+  "discovery_p": 0.185369
+ },
+ {
+  "id": "NUM_49",
+  "claim": "Number 49 is hot",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "+ (drawn more than 10% of the time)",
+  "discovery_p": 1.0
+ },
+ {
+  "id": "NUM_50",
+  "claim": "Number 50 is hot",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "+ (drawn more than 10% of the time)",
+  "discovery_p": 0.845169
+ },
+ {
+  "id": "NUM_51",
+  "claim": "Number 51 is hot",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "+ (drawn more than 10% of the time)",
+  "discovery_p": 0.33005
+ },
+ {
+  "id": "NUM_52",
+  "claim": "Number 52 is hot",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "+ (drawn more than 10% of the time)",
+  "discovery_p": 0.581872
+ },
+ {
+  "id": "NUM_53",
+  "claim": "Number 53 is hot",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "+ (drawn more than 10% of the time)",
+  "discovery_p": 0.051248
+ },
+ {
+  "id": "NUM_54",
+  "claim": "Number 54 is hot",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "+ (drawn more than 10% of the time)",
+  "discovery_p": 0.14324
+ },
+ {
+  "id": "NUM_55",
+  "claim": "Number 55 is cold",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "- (drawn less than 10% of the time)",
+  "discovery_p": 0.018077
+ },
+ {
+  "id": "NUM_56",
+  "claim": "Number 56 is hot",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "+ (drawn more than 10% of the time)",
+  "discovery_p": 0.682694
+ },
+ {
+  "id": "NUM_57",
+  "claim": "Number 57 is cold",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "- (drawn less than 10% of the time)",
+  "discovery_p": 0.162135
+ },
+ {
+  "id": "NUM_58",
+  "claim": "Number 58 is cold",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "- (drawn less than 10% of the time)",
+  "discovery_p": 0.870922
+ },
+ {
+  "id": "NUM_59",
+  "claim": "Number 59 is cold",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "- (drawn less than 10% of the time)",
+  "discovery_p": 0.984774
+ },
+ {
+  "id": "NUM_60",
+  "claim": "Number 60 is cold",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "- (drawn less than 10% of the time)",
+  "discovery_p": 0.238921
+ },
+ {
+  "id": "SET_HOT6",
+  "claim": "The set 4, 5, 10, 23, 53, 54 is hot",
+  "statistic": "hits on the frozen set; discovery p adjusted for selection by simulation, confirmation exact",
+  "direction": "+ (more hits than 0.6 per draw)",
+  "discovery_p": 0.515299
+ },
+ {
+  "id": "SET_COLD6",
+  "claim": "The set 9, 15, 21, 22, 26, 55 is cold",
+  "statistic": "hits on the frozen set; discovery p adjusted for selection by simulation, confirmation exact",
+  "direction": "- (fewer hits than 0.6 per draw)",
+  "discovery_p": 0.047863
+ },
+ {
+  "id": "SET_HOT6_TRUCK",
+  "claim": "The set 5, 10, 23, 37, 53, 54 is hot in the lottery truck",
+  "statistic": "hits on the frozen set; discovery p adjusted for selection by simulation, confirmation exact",
+  "direction": "+ (more hits than 0.6 per draw at that venue type)",
+  "discovery_p": 0.773215
+ },
+ {
+  "id": "SET_HOT6_FIXED",
+  "claim": "The set 2, 4, 10, 24, 38, 51 is hot in auditoriums and TV studios",
+  "statistic": "hits on the frozen set; discovery p adjusted for selection by simulation, confirmation exact",
+  "direction": "+ (more hits than 0.6 per draw at that venue type)",
+  "discovery_p": 0.025465
+ },
+ {
+  "id": "SET_HOT6_ESPACO",
+  "claim": "The set 2, 25, 27, 45, 46, 59 is hot in Espaco Loterias Caixa",
+  "statistic": "hits on the frozen set; discovery p adjusted for selection by simulation, confirmation exact",
+  "direction": "+ (more hits than 0.6 per draw at that venue type)",
+  "discovery_p": 0.777082
+ },
+ {
+  "id": "PAIR_TOP",
+  "claim": "The pair 5, 33 comes together too often",
+  "statistic": "times drawn together; discovery p adjusted for choosing the top of 1,770 pairs",
+  "direction": "+ (more than 30/3540 of draws)",
+  "discovery_p": 0.889074
+ },
+ {
+  "id": "FIRST_TOP",
+  "claim": "Number 28 is the first ball too often",
+  "statistic": "times drawn first; discovery p adjusted for choosing the top of 60",
+  "direction": "+ (more than 1/60 of draws)",
+  "discovery_p": 0.357909
+ },
+ {
+  "id": "WEIGHTED_HOT",
+  "claim": "Numbers above average in draws 1-2169 stay above average, in proportion",
+  "statistic": "sum of draws 1-2169 z-scores over the numbers drawn; discovery p equals FREQ_CHI2",
+  "direction": "+ (higher than fair)",
+  "discovery_p": 0.188654
+ },
+ {
+  "id": "BET_HOT_10",
+  "claim": "Betting on the six numbers most drawn in the last 10 draws beats random choice",
+  "statistic": "walk-forward hits from draw 501 on, exact hypergeometric null",
+  "direction": "+ (more than 0.6 hits per draw)",
+  "discovery_p": 0.414473
+ },
+ {
+  "id": "BET_HOT_25",
+  "claim": "Betting on the six numbers most drawn in the last 25 draws beats random choice",
+  "statistic": "walk-forward hits from draw 501 on, exact hypergeometric null",
+  "direction": "+ (more than 0.6 hits per draw)",
+  "discovery_p": 0.414473
+ },
+ {
+  "id": "BET_HOT_50",
+  "claim": "Betting on the six numbers most drawn in the last 50 draws beats random choice",
+  "statistic": "walk-forward hits from draw 501 on, exact hypergeometric null",
+  "direction": "+ (more than 0.6 hits per draw)",
+  "discovery_p": 0.008467
+ },
+ {
+  "id": "BET_HOT_100",
+  "claim": "Betting on the six numbers most drawn in the last 100 draws beats random choice",
+  "statistic": "walk-forward hits from draw 501 on, exact hypergeometric null",
+  "direction": "+ (more than 0.6 hits per draw)",
+  "discovery_p": 0.124812
+ },
+ {
+  "id": "BET_HOT_250",
+  "claim": "Betting on the six numbers most drawn in the last 250 draws beats random choice",
+  "statistic": "walk-forward hits from draw 501 on, exact hypergeometric null",
+  "direction": "+ (more than 0.6 hits per draw)",
+  "discovery_p": 0.510968
+ },
+ {
+  "id": "BET_HOT_500",
+  "claim": "Betting on the six numbers most drawn in the last 500 draws beats random choice",
+  "statistic": "walk-forward hits from draw 501 on, exact hypergeometric null",
+  "direction": "+ (more than 0.6 hits per draw)",
+  "discovery_p": 0.776645
+ },
+ {
+  "id": "BET_HOT_ALL",
+  "claim": "Betting on the six numbers most drawn in all earlier draws beats random choice",
+  "statistic": "walk-forward hits from draw 501 on, exact hypergeometric null",
+  "direction": "+ (more than 0.6 hits per draw)",
+  "discovery_p": 0.766047
+ },
+ {
+  "id": "BET_COLD_10",
+  "claim": "Betting on the six numbers least drawn in the last 10 draws beats random choice",
+  "statistic": "walk-forward hits from draw 501 on, exact hypergeometric null",
+  "direction": "+ (more than 0.6 hits per draw)",
+  "discovery_p": 0.918177
+ },
+ {
+  "id": "BET_COLD_25",
+  "claim": "Betting on the six numbers least drawn in the last 25 draws beats random choice",
+  "statistic": "walk-forward hits from draw 501 on, exact hypergeometric null",
+  "direction": "+ (more than 0.6 hits per draw)",
+  "discovery_p": 0.881376
+ },
+ {
+  "id": "BET_COLD_50",
+  "claim": "Betting on the six numbers least drawn in the last 50 draws beats random choice",
+  "statistic": "walk-forward hits from draw 501 on, exact hypergeometric null",
+  "direction": "+ (more than 0.6 hits per draw)",
+  "discovery_p": 0.928312
+ },
+ {
+  "id": "BET_COLD_100",
+  "claim": "Betting on the six numbers least drawn in the last 100 draws beats random choice",
+  "statistic": "walk-forward hits from draw 501 on, exact hypergeometric null",
+  "direction": "+ (more than 0.6 hits per draw)",
+  "discovery_p": 0.68475
+ },
+ {
+  "id": "BET_COLD_250",
+  "claim": "Betting on the six numbers least drawn in the last 250 draws beats random choice",
+  "statistic": "walk-forward hits from draw 501 on, exact hypergeometric null",
+  "direction": "+ (more than 0.6 hits per draw)",
+  "discovery_p": 0.959542
+ },
+ {
+  "id": "BET_COLD_500",
+  "claim": "Betting on the six numbers least drawn in the last 500 draws beats random choice",
+  "statistic": "walk-forward hits from draw 501 on, exact hypergeometric null",
+  "direction": "+ (more than 0.6 hits per draw)",
+  "discovery_p": 0.646624
+ },
+ {
+  "id": "BET_COLD_ALL",
+  "claim": "Betting on the six numbers least drawn in all earlier draws beats random choice",
+  "statistic": "walk-forward hits from draw 501 on, exact hypergeometric null",
+  "direction": "+ (more than 0.6 hits per draw)",
+  "discovery_p": 0.816228
+ },
+ {
+  "id": "BET_OVERDUE",
+  "claim": "Betting on the six numbers longest absent beats random choice",
+  "statistic": "walk-forward hits from draw 501 on, exact hypergeometric null",
+  "direction": "+ (more than 0.6 hits per draw)",
+  "discovery_p": 0.945674
+ },
+ {
+  "id": "M1_FREQ_CHI2",
+  "claim": "Some numbers are drawn more often than others [draws 1-1139, old two-drum machine]",
+  "statistic": "chi-square of 60 counts, simulated null",
+  "direction": "+ (higher than fair)",
+  "discovery_p": 0.169922
+ },
+ {
+  "id": "M1_SPLIT_HALF",
+  "claim": "Numbers hot in the first half stay hot in the second [draws 1-1139, old two-drum machine]",
+  "statistic": "correlation of counts between halves of the range",
+  "direction": "+ (higher than fair)",
+  "discovery_p": 0.100993
+ },
+ {
+  "id": "M1_FIRST_CHI2",
+  "claim": "The first ball is not uniform [draws 1-1139, old two-drum machine]",
+  "statistic": "chi-square of first-ball counts",
+  "direction": "+ (higher than fair)",
+  "discovery_p": 0.934071
+ },
+ {
+  "id": "M1_LAST_CHI2",
+  "claim": "The sixth ball is not uniform [draws 1-1139, old two-drum machine]",
+  "statistic": "chi-square of sixth-ball counts",
+  "direction": "+ (higher than fair)",
+  "discovery_p": 0.810146
+ },
+ {
+  "id": "M1_POSITION_CHI2",
+  "claim": "Some numbers prefer certain draw positions [draws 1-1139, old two-drum machine]",
+  "statistic": "chi-square of number x position, given each number's total",
+  "direction": "+ (higher than fair)",
+  "discovery_p": 0.997
+ },
+ {
+  "id": "M1_ORDER_TREND",
+  "claim": "Number size is related to draw position [draws 1-1139, old two-drum machine]",
+  "statistic": "sum of (position - mean) x number",
+  "direction": "- (lower than fair)",
+  "discovery_p": 0.30198
+ },
+ {
+  "id": "M1_ORDER_STEP",
+  "claim": "Balls drawn one after another are closer or further apart than chance [draws 1-1139, old two-drum machine]",
+  "statistic": "sum of |difference| between successive balls",
+  "direction": "+ (higher than fair)",
+  "discovery_p": 0.421572
+ },
+ {
+  "id": "M1_TENS_CHI2",
+  "claim": "Tens digits are not uniform (60 counted as 00) [draws 1-1139, old two-drum machine]",
+  "statistic": "chi-square of 6 tens digits",
+  "direction": "+ (higher than fair)",
+  "discovery_p": 0.863342
+ },
+ {
+  "id": "M1_UNITS_CHI2",
+  "claim": "Units digits are not uniform [draws 1-1139, old two-drum machine]",
+  "statistic": "chi-square of 10 units digits",
+  "direction": "+ (higher than fair)",
+  "discovery_p": 0.198653
+ },
+ {
+  "id": "M1_PAIR_CHI2",
+  "claim": "Some pairs come together more often than others [draws 1-1139, old two-drum machine]",
+  "statistic": "chi-square of 1,770 pair counts",
+  "direction": "+ (higher than fair)",
+  "discovery_p": 0.485834
+ },
+ {
+  "id": "M1_CONSECUTIVE",
+  "claim": "Consecutive numbers in one draw are not at the fair rate [draws 1-1139, old two-drum machine]",
+  "statistic": "count of adjacent-number pairs",
+  "direction": "- (lower than fair)",
+  "discovery_p": 0.784881
+ },
+ {
+  "id": "M1_GAP_CHI2",
+  "claim": "Waiting times between appearances are not geometric [draws 1-1139, old two-drum machine]",
+  "statistic": "chi-square of gaps in 10 bins",
+  "direction": "+ (higher than fair)",
+  "discovery_p": 0.460903
+ },
+ {
+  "id": "M1_GAP_MAX",
+  "claim": "Some number stays away unusually long [draws 1-1139, old two-drum machine]",
+  "statistic": "longest gap between appearances",
+  "direction": "+ (higher than fair)",
+  "discovery_p": 0.445837
+ },
+ {
+  "id": "M1_ERA_CHI2",
+  "claim": "Number frequencies change between eras [draws 1-1139, old two-drum machine]",
+  "statistic": "chi-square of number x 5 equal eras",
+  "direction": "+ (higher than fair)",
+  "discovery_p": 0.469035
+ },
+ {
+  "id": "M1_TREND_CHI2",
+  "claim": "Number frequencies drift steadily with time [draws 1-1139, old two-drum machine]",
+  "statistic": "sum of squared linear time trends",
+  "direction": "+ (higher than fair)",
+  "discovery_p": 0.675888
+ },
+ {
+  "id": "M1_SUM_MEAN",
+  "claim": "The mean sum of the six numbers is not 183 [draws 1-1139, old two-drum machine]",
+  "statistic": "total of all sums",
+  "direction": "+ (higher than fair)",
+  "discovery_p": 0.621559
+ },
+ {
+  "id": "M1_SUM_VAR",
+  "claim": "The spread of the sums is not the fair one [draws 1-1139, old two-drum machine]",
+  "statistic": "sum of (sum - 183)^2",
+  "direction": "- (lower than fair)",
+  "discovery_p": 0.115192
+ },
+ {
+  "id": "M1_SUM_SERIAL",
+  "claim": "The sum of a draw is related to the previous sum [draws 1-1139, old two-drum machine]",
+  "statistic": "lag-1 autocovariance of sums",
+  "direction": "- (lower than fair)",
+  "discovery_p": 0.491567
+ },
+ {
+  "id": "M1_ODD_DIST",
+  "claim": "The split into odd and even is not the fair one [draws 1-1139, old two-drum machine]",
+  "statistic": "chi-square of odd count 0-6",
+  "direction": "+ (higher than fair)",
+  "discovery_p": 0.025932
+ },
+ {
+  "id": "M1_LOW_DIST",
+  "claim": "The split into low (1-30) and high is not the fair one [draws 1-1139, old two-drum machine]",
+  "statistic": "chi-square of low count 0-6",
+  "direction": "+ (higher than fair)",
+  "discovery_p": 0.062129
+ },
+ {
+  "id": "M1_REPEAT_LAG1",
+  "claim": "Numbers of the previous draw repeat at an unfair rate [draws 1-1139, old two-drum machine]",
+  "statistic": "total hits on the set fixed before each draw, exact hypergeometric null",
+  "direction": "- (fewer hits than fair)",
+  "discovery_p": 0.185713
+ },
+ {
+  "id": "M1_REPEAT_LAG2",
+  "claim": "Numbers from two draws ago repeat at an unfair rate [draws 1-1139, old two-drum machine]",
+  "statistic": "total hits on the set fixed before each draw, exact hypergeometric null",
+  "direction": "- (fewer hits than fair)",
+  "discovery_p": 0.624114
+ },
+ {
+  "id": "M1_REPEAT_LAG3",
+  "claim": "Numbers from three draws ago repeat at an unfair rate [draws 1-1139, old two-drum machine]",
+  "statistic": "total hits on the set fixed before each draw, exact hypergeometric null",
+  "direction": "- (fewer hits than fair)",
+  "discovery_p": 0.800205
+ },
+ {
+  "id": "M1_REPEAT_FIRST_BALL",
+  "claim": "The first ball of a draw returns in the next draw at an unfair rate [draws 1-1139, old two-drum machine]",
+  "statistic": "total hits on the set fixed before each draw, exact hypergeometric null",
+  "direction": "- (fewer hits than fair)",
+  "discovery_p": 0.908087
+ },
+ {
+  "id": "M1_ODD_MEAN",
+  "claim": "Odd numbers are not drawn half of the time [draws 1-1139, old two-drum machine]",
+  "statistic": "total hits on the set fixed before each draw, exact hypergeometric null",
+  "direction": "+ (more hits than fair)",
+  "discovery_p": 0.425691
+ },
+ {
+  "id": "M1_LOW_MEAN",
+  "claim": "Numbers 1-30 are not drawn half of the time [draws 1-1139, old two-drum machine]",
+  "statistic": "total hits on the set fixed before each draw, exact hypergeometric null",
+  "direction": "- (fewer hits than fair)",
+  "discovery_p": 0.305747
+ },
+ {
+  "id": "M1_NEIGHBOUR_LAG1",
+  "claim": "Numbers next to the previous draw's numbers come at an unfair rate [draws 1-1139, old two-drum machine]",
+  "statistic": "standardised hits on the set fixed before each draw, simulated null",
+  "direction": "+ (more hits than fair)",
+  "discovery_p": 0.325578
+ },
+ {
+  "id": "M1_OVERDUE_20",
+  "claim": "Numbers absent for 20 or more draws are due [draws 1-1139, old two-drum machine]",
+  "statistic": "standardised hits on the set fixed before each draw, simulated null",
+  "direction": "+ (more hits than fair)",
+  "discovery_p": 0.455303
+ },
+ {
+  "id": "M1_OVERDUE_30",
+  "claim": "Numbers absent for 30 or more draws are due [draws 1-1139, old two-drum machine]",
+  "statistic": "standardised hits on the set fixed before each draw, simulated null",
+  "direction": "+ (more hits than fair)",
+  "discovery_p": 0.885274
+ },
+ {
+  "id": "M1_LAG_TOP",
+  "claim": "Numbers from exactly 7 draws earlier come back too often [draws 1-1139, old two-drum machine]",
+  "statistic": "overlap at that lag; discovery p adjusted for choosing the largest of lags 1-50, confirmation exact",
+  "direction": "+ (more than 0.6 per draw)",
+  "discovery_p": 0.301313
+ },
+ {
+  "id": "M1_SET_HOT6",
+  "claim": "The set 4, 5, 16, 33, 41, 42 is hot [draws 1-1139, old two-drum machine]",
+  "statistic": "hits on the frozen set; discovery p adjusted for selection by simulation, confirmation exact",
+  "direction": "+ (more hits than 0.6 per draw)",
+  "discovery_p": 0.471569
+ },
+ {
+  "id": "M1_SET_COLD6",
+  "claim": "The set 9, 11, 22, 26, 39, 48 is cold [draws 1-1139, old two-drum machine]",
+  "statistic": "hits on the frozen set; discovery p adjusted for selection by simulation, confirmation exact",
+  "direction": "- (fewer hits than 0.6 per draw)",
+  "discovery_p": 0.232118
+ },
+ {
+  "id": "M1_PAIR_TOP",
+  "claim": "The pair 5, 33 comes together too often [draws 1-1139, old two-drum machine]",
+  "statistic": "times drawn together; discovery p adjusted for choosing the top of 1,770 pairs",
+  "direction": "+ (more than 30/3540 of draws)",
+  "discovery_p": 0.015399
+ },
+ {
+  "id": "M1_FIRST_TOP",
+  "claim": "Number 49 is the first ball too often [draws 1-1139, old two-drum machine]",
+  "statistic": "times drawn first; discovery p adjusted for choosing the top of 60",
+  "direction": "+ (more than 1/60 of draws)",
+  "discovery_p": 0.692421
+ },
+ {
+  "id": "M1_WEIGHTED_HOT",
+  "claim": "Numbers above average in draws 1-1139 stay above average, in proportion [draws 1-1139, old two-drum machine]",
+  "statistic": "sum of draws 1-1139 z-scores over the numbers drawn; discovery p equals FREQ_CHI2",
+  "direction": "+ (higher than fair)",
+  "discovery_p": 0.169922
+ },
+ {
+  "id": "M1_BET_HOT_10",
+  "claim": "Betting on the six numbers most drawn in the last 10 draws beats random choice [draws 1-1139, old two-drum machine]",
+  "statistic": "walk-forward hits from draw 501 on, exact hypergeometric null",
+  "direction": "+ (more than 0.6 hits per draw)",
+  "discovery_p": 0.709794
+ },
+ {
+  "id": "M1_BET_HOT_25",
+  "claim": "Betting on the six numbers most drawn in the last 25 draws beats random choice [draws 1-1139, old two-drum machine]",
+  "statistic": "walk-forward hits from draw 501 on, exact hypergeometric null",
+  "direction": "+ (more than 0.6 hits per draw)",
+  "discovery_p": 0.118027
+ },
+ {
+  "id": "M1_BET_HOT_50",
+  "claim": "Betting on the six numbers most drawn in the last 50 draws beats random choice [draws 1-1139, old two-drum machine]",
+  "statistic": "walk-forward hits from draw 501 on, exact hypergeometric null",
+  "direction": "+ (more than 0.6 hits per draw)",
+  "discovery_p": 0.02512
+ },
+ {
+  "id": "M1_BET_HOT_100",
+  "claim": "Betting on the six numbers most drawn in the last 100 draws beats random choice [draws 1-1139, old two-drum machine]",
+  "statistic": "walk-forward hits from draw 501 on, exact hypergeometric null",
+  "direction": "+ (more than 0.6 hits per draw)",
+  "discovery_p": 0.057942
+ },
+ {
+  "id": "M1_BET_HOT_250",
+  "claim": "Betting on the six numbers most drawn in the last 250 draws beats random choice [draws 1-1139, old two-drum machine]",
+  "statistic": "walk-forward hits from draw 501 on, exact hypergeometric null",
+  "direction": "+ (more than 0.6 hits per draw)",
+  "discovery_p": 0.728892
+ },
+ {
+  "id": "M1_BET_HOT_500",
+  "claim": "Betting on the six numbers most drawn in the last 500 draws beats random choice [draws 1-1139, old two-drum machine]",
+  "statistic": "walk-forward hits from draw 501 on, exact hypergeometric null",
+  "direction": "+ (more than 0.6 hits per draw)",
+  "discovery_p": 0.954904
+ },
+ {
+  "id": "M1_BET_HOT_ALL",
+  "claim": "Betting on the six numbers most drawn in all earlier draws beats random choice [draws 1-1139, old two-drum machine]",
+  "statistic": "walk-forward hits from draw 501 on, exact hypergeometric null",
+  "direction": "+ (more than 0.6 hits per draw)",
+  "discovery_p": 0.9285
+ },
+ {
+  "id": "M1_BET_COLD_10",
+  "claim": "Betting on the six numbers least drawn in the last 10 draws beats random choice [draws 1-1139, old two-drum machine]",
+  "statistic": "walk-forward hits from draw 501 on, exact hypergeometric null",
+  "direction": "+ (more than 0.6 hits per draw)",
+  "discovery_p": 0.517725
+ },
+ {
+  "id": "M1_BET_COLD_25",
+  "claim": "Betting on the six numbers least drawn in the last 25 draws beats random choice [draws 1-1139, old two-drum machine]",
+  "statistic": "walk-forward hits from draw 501 on, exact hypergeometric null",
+  "direction": "+ (more than 0.6 hits per draw)",
+  "discovery_p": 0.829054
+ },
+ {
+  "id": "M1_BET_COLD_50",
+  "claim": "Betting on the six numbers least drawn in the last 50 draws beats random choice [draws 1-1139, old two-drum machine]",
+  "statistic": "walk-forward hits from draw 501 on, exact hypergeometric null",
+  "direction": "+ (more than 0.6 hits per draw)",
+  "discovery_p": 0.450544
+ },
+ {
+  "id": "M1_BET_COLD_100",
+  "claim": "Betting on the six numbers least drawn in the last 100 draws beats random choice [draws 1-1139, old two-drum machine]",
+  "statistic": "walk-forward hits from draw 501 on, exact hypergeometric null",
+  "direction": "+ (more than 0.6 hits per draw)",
+  "discovery_p": 0.562429
+ },
+ {
+  "id": "M1_BET_COLD_250",
+  "claim": "Betting on the six numbers least drawn in the last 250 draws beats random choice [draws 1-1139, old two-drum machine]",
+  "statistic": "walk-forward hits from draw 501 on, exact hypergeometric null",
+  "direction": "+ (more than 0.6 hits per draw)",
+  "discovery_p": 0.920345
+ },
+ {
+  "id": "M1_BET_COLD_500",
+  "claim": "Betting on the six numbers least drawn in the last 500 draws beats random choice [draws 1-1139, old two-drum machine]",
+  "statistic": "walk-forward hits from draw 501 on, exact hypergeometric null",
+  "direction": "+ (more than 0.6 hits per draw)",
+  "discovery_p": 0.728892
+ },
+ {
+  "id": "M1_BET_COLD_ALL",
+  "claim": "Betting on the six numbers least drawn in all earlier draws beats random choice [draws 1-1139, old two-drum machine]",
+  "statistic": "walk-forward hits from draw 501 on, exact hypergeometric null",
+  "direction": "+ (more than 0.6 hits per draw)",
+  "discovery_p": 0.450544
+ },
+ {
+  "id": "M1_BET_OVERDUE",
+  "claim": "Betting on the six numbers longest absent beats random choice [draws 1-1139, old two-drum machine]",
+  "statistic": "walk-forward hits from draw 501 on, exact hypergeometric null",
+  "direction": "+ (more than 0.6 hits per draw)",
+  "discovery_p": 0.728892
+ },
+ {
+  "id": "M2_FREQ_CHI2",
+  "claim": "Some numbers are drawn more often than others [draws 1140-2169, current machine]",
+  "statistic": "chi-square of 60 counts, simulated null",
+  "direction": "+ (higher than fair)",
+  "discovery_p": 0.228251
+ },
+ {
+  "id": "M2_SPLIT_HALF",
+  "claim": "Numbers hot in the first half stay hot in the second [draws 1140-2169, current machine]",
+  "statistic": "correlation of counts between halves of the range",
+  "direction": "+ (higher than fair)",
+  "discovery_p": 0.462502
+ },
+ {
+  "id": "M2_FIRST_CHI2",
+  "claim": "The first ball is not uniform [draws 1140-2169, current machine]",
+  "statistic": "chi-square of first-ball counts",
+  "direction": "+ (higher than fair)",
+  "discovery_p": 0.179988
+ },
+ {
+  "id": "M2_LAST_CHI2",
+  "claim": "The sixth ball is not uniform [draws 1140-2169, current machine]",
+  "statistic": "chi-square of sixth-ball counts",
+  "direction": "+ (higher than fair)",
+  "discovery_p": 0.980601
+ },
+ {
+  "id": "M2_POSITION_CHI2",
+  "claim": "Some numbers prefer certain draw positions [draws 1140-2169, current machine]",
+  "statistic": "chi-square of number x position, given each number's total",
+  "direction": "+ (higher than fair)",
+  "discovery_p": 0.863476
+ },
+ {
+  "id": "M2_ORDER_TREND",
+  "claim": "Number size is related to draw position [draws 1140-2169, current machine]",
+  "statistic": "sum of (position - mean) x number",
+  "direction": "+ (higher than fair)",
+  "discovery_p": 0.513032
+ },
+ {
+  "id": "M2_ORDER_STEP",
+  "claim": "Balls drawn one after another are closer or further apart than chance [draws 1140-2169, current machine]",
+  "statistic": "sum of |difference| between successive balls",
+  "direction": "- (lower than fair)",
+  "discovery_p": 0.302913
+ },
+ {
+  "id": "M2_TENS_CHI2",
+  "claim": "Tens digits are not uniform (60 counted as 00) [draws 1140-2169, current machine]",
+  "statistic": "chi-square of 6 tens digits",
+  "direction": "+ (higher than fair)",
+  "discovery_p": 0.710753
+ },
+ {
+  "id": "M2_UNITS_CHI2",
+  "claim": "Units digits are not uniform [draws 1140-2169, current machine]",
+  "statistic": "chi-square of 10 units digits",
+  "direction": "+ (higher than fair)",
+  "discovery_p": 0.513899
+ },
+ {
+  "id": "M2_PAIR_CHI2",
+  "claim": "Some pairs come together more often than others [draws 1140-2169, current machine]",
+  "statistic": "chi-square of 1,770 pair counts",
+  "direction": "+ (higher than fair)",
+  "discovery_p": 0.509699
+ },
+ {
+  "id": "M2_CONSECUTIVE",
+  "claim": "Consecutive numbers in one draw are not at the fair rate [draws 1140-2169, current machine]",
+  "statistic": "count of adjacent-number pairs",
+  "direction": "+ (higher than fair)",
+  "discovery_p": 1.0
+ },
+ {
+  "id": "M2_GAP_CHI2",
+  "claim": "Waiting times between appearances are not geometric [draws 1140-2169, current machine]",
+  "statistic": "chi-square of gaps in 10 bins",
+  "direction": "+ (higher than fair)",
+  "discovery_p": 0.747017
+ },
+ {
+  "id": "M2_GAP_MAX",
+  "claim": "Some number stays away unusually long [draws 1140-2169, current machine]",
+  "statistic": "longest gap between appearances",
+  "direction": "+ (higher than fair)",
+  "discovery_p": 0.714152
+ },
+ {
+  "id": "M2_ERA_CHI2",
+  "claim": "Number frequencies change between eras [draws 1140-2169, current machine]",
+  "statistic": "chi-square of number x 5 equal eras",
+  "direction": "+ (higher than fair)",
+  "discovery_p": 0.0056
+ },
+ {
+  "id": "M2_TREND_CHI2",
+  "claim": "Number frequencies drift steadily with time [draws 1140-2169, current machine]",
+  "statistic": "sum of squared linear time trends",
+  "direction": "+ (higher than fair)",
+  "discovery_p": 0.173188
+ },
+ {
+  "id": "M2_SUM_MEAN",
+  "claim": "The mean sum of the six numbers is not 183 [draws 1140-2169, current machine]",
+  "statistic": "total of all sums",
+  "direction": "- (lower than fair)",
+  "discovery_p": 0.453436
+ },
+ {
+  "id": "M2_SUM_VAR",
+  "claim": "The spread of the sums is not the fair one [draws 1140-2169, current machine]",
+  "statistic": "sum of (sum - 183)^2",
+  "direction": "+ (higher than fair)",
+  "discovery_p": 0.356643
+ },
+ {
+  "id": "M2_SUM_SERIAL",
+  "claim": "The sum of a draw is related to the previous sum [draws 1140-2169, current machine]",
+  "statistic": "lag-1 autocovariance of sums",
+  "direction": "- (lower than fair)",
+  "discovery_p": 0.157056
+ },
+ {
+  "id": "M2_ODD_DIST",
+  "claim": "The split into odd and even is not the fair one [draws 1140-2169, current machine]",
+  "statistic": "chi-square of odd count 0-6",
+  "direction": "+ (higher than fair)",
+  "discovery_p": 0.169122
+ },
+ {
+  "id": "M2_LOW_DIST",
+  "claim": "The split into low (1-30) and high is not the fair one [draws 1140-2169, current machine]",
+  "statistic": "chi-square of low count 0-6",
+  "direction": "+ (higher than fair)",
+  "discovery_p": 0.959869
+ },
+ {
+  "id": "M2_REPEAT_LAG1",
+  "claim": "Numbers of the previous draw repeat at an unfair rate [draws 1140-2169, current machine]",
+  "statistic": "total hits on the set fixed before each draw, exact hypergeometric null",
+  "direction": "- (fewer hits than fair)",
+  "discovery_p": 0.866439
+ },
+ {
+  "id": "M2_REPEAT_LAG2",
+  "claim": "Numbers from two draws ago repeat at an unfair rate [draws 1140-2169, current machine]",
+  "statistic": "total hits on the set fixed before each draw, exact hypergeometric null",
+  "direction": "- (fewer hits than fair)",
+  "discovery_p": 0.443974
+ },
+ {
+  "id": "M2_REPEAT_LAG3",
+  "claim": "Numbers from three draws ago repeat at an unfair rate [draws 1140-2169, current machine]",
+  "statistic": "total hits on the set fixed before each draw, exact hypergeometric null",
+  "direction": "- (fewer hits than fair)",
+  "discovery_p": 0.803819
+ },
+ {
+  "id": "M2_REPEAT_FIRST_BALL",
+  "claim": "The first ball of a draw returns in the next draw at an unfair rate [draws 1140-2169, current machine]",
+  "statistic": "total hits on the set fixed before each draw, exact hypergeometric null",
+  "direction": "- (fewer hits than fair)",
+  "discovery_p": 0.328865
+ },
+ {
+  "id": "M2_ODD_MEAN",
+  "claim": "Odd numbers are not drawn half of the time [draws 1140-2169, current machine]",
+  "statistic": "total hits on the set fixed before each draw, exact hypergeometric null",
+  "direction": "- (fewer hits than fair)",
+  "discovery_p": 0.028234
+ },
+ {
+  "id": "M2_LOW_MEAN",
+  "claim": "Numbers 1-30 are not drawn half of the time [draws 1140-2169, current machine]",
+  "statistic": "total hits on the set fixed before each draw, exact hypergeometric null",
+  "direction": "+ (more hits than fair)",
+  "discovery_p": 0.821172
+ },
+ {
+  "id": "M2_NEIGHBOUR_LAG1",
+  "claim": "Numbers next to the previous draw's numbers come at an unfair rate [draws 1140-2169, current machine]",
+  "statistic": "standardised hits on the set fixed before each draw, simulated null",
+  "direction": "+ (more hits than fair)",
+  "discovery_p": 0.261716
+ },
+ {
+  "id": "M2_OVERDUE_20",
+  "claim": "Numbers absent for 20 or more draws are due [draws 1140-2169, current machine]",
+  "statistic": "standardised hits on the set fixed before each draw, simulated null",
+  "direction": "+ (more hits than fair)",
+  "discovery_p": 0.808613
+ },
+ {
+  "id": "M2_OVERDUE_30",
+  "claim": "Numbers absent for 30 or more draws are due [draws 1140-2169, current machine]",
+  "statistic": "standardised hits on the set fixed before each draw, simulated null",
+  "direction": "+ (more hits than fair)",
+  "discovery_p": 0.468035
+ },
+ {
+  "id": "M2_LAG_TOP",
+  "claim": "Numbers from exactly 47 draws earlier come back too often [draws 1140-2169, current machine]",
+  "statistic": "overlap at that lag; discovery p adjusted for choosing the largest of lags 1-50, confirmation exact",
+  "direction": "+ (more than 0.6 per draw)",
+  "discovery_p": 0.265382
+ },
+ {
+  "id": "M2_NUM_01",
+  "claim": "Number 1 is hot [draws 1140-2169, current machine]",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "+ (drawn more than 10% of the time)",
+  "discovery_p": 1.0
+ },
+ {
+  "id": "M2_NUM_02",
+  "claim": "Number 2 is hot [draws 1140-2169, current machine]",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "+ (drawn more than 10% of the time)",
+  "discovery_p": 0.073723
+ },
+ {
+  "id": "M2_NUM_03",
+  "claim": "Number 3 is cold [draws 1140-2169, current machine]",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "- (drawn less than 10% of the time)",
+  "discovery_p": 0.229756
+ },
+ {
+  "id": "M2_NUM_04",
+  "claim": "Number 4 is hot [draws 1140-2169, current machine]",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "+ (drawn more than 10% of the time)",
+  "discovery_p": 0.707301
+ },
+ {
+  "id": "M2_NUM_05",
+  "claim": "Number 5 is hot [draws 1140-2169, current machine]",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "+ (drawn more than 10% of the time)",
+  "discovery_p": 0.494829
+ },
+ {
+  "id": "M2_NUM_06",
+  "claim": "Number 6 is hot [draws 1140-2169, current machine]",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "+ (drawn more than 10% of the time)",
+  "discovery_p": 0.197183
+ },
+ {
+  "id": "M2_NUM_07",
+  "claim": "Number 7 is cold [draws 1140-2169, current machine]",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "- (drawn less than 10% of the time)",
+  "discovery_p": 0.190636
+ },
+ {
+  "id": "M2_NUM_08",
+  "claim": "Number 8 is cold [draws 1140-2169, current machine]",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "- (drawn less than 10% of the time)",
+  "discovery_p": 0.969617
+ },
+ {
+  "id": "M2_NUM_09",
+  "claim": "Number 9 is cold [draws 1140-2169, current machine]",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "- (drawn less than 10% of the time)",
+  "discovery_p": 0.574221
+ },
+ {
+  "id": "M2_NUM_10",
+  "claim": "Number 10 is hot [draws 1140-2169, current machine]",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "+ (drawn more than 10% of the time)",
+  "discovery_p": 0.003066
+ },
+ {
+  "id": "M2_NUM_11",
+  "claim": "Number 11 is hot [draws 1140-2169, current machine]",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "+ (drawn more than 10% of the time)",
+  "discovery_p": 0.16457
+ },
+ {
+  "id": "M2_NUM_12",
+  "claim": "Number 12 is cold [draws 1140-2169, current machine]",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "- (drawn less than 10% of the time)",
+  "discovery_p": 0.504426
+ },
+ {
+  "id": "M2_NUM_13",
+  "claim": "Number 13 is hot [draws 1140-2169, current machine]",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "+ (drawn more than 10% of the time)",
+  "discovery_p": 0.94758
+ },
+ {
+  "id": "M2_NUM_14",
+  "claim": "Number 14 is cold [draws 1140-2169, current machine]",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "- (drawn less than 10% of the time)",
+  "discovery_p": 0.969617
+ },
+ {
+  "id": "M2_NUM_15",
+  "claim": "Number 15 is cold [draws 1140-2169, current machine]",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "- (drawn less than 10% of the time)",
+  "discovery_p": 0.102263
+ },
+ {
+  "id": "M2_NUM_16",
+  "claim": "Number 16 is cold [draws 1140-2169, current machine]",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "- (drawn less than 10% of the time)",
+  "discovery_p": 0.323839
+ },
+ {
+  "id": "M2_NUM_17",
+  "claim": "Number 17 is cold [draws 1140-2169, current machine]",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "- (drawn less than 10% of the time)",
+  "discovery_p": 0.886903
+ },
+ {
+  "id": "M2_NUM_18",
+  "claim": "Number 18 is hot [draws 1140-2169, current machine]",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "+ (drawn more than 10% of the time)",
+  "discovery_p": 0.632541
+ },
+ {
+  "id": "M2_NUM_19",
+  "claim": "Number 19 is hot [draws 1140-2169, current machine]",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "+ (drawn more than 10% of the time)",
+  "discovery_p": 1.0
+ },
+ {
+  "id": "M2_NUM_20",
+  "claim": "Number 20 is cold [draws 1140-2169, current machine]",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "- (drawn less than 10% of the time)",
+  "discovery_p": 0.886903
+ },
+ {
+  "id": "M2_NUM_21",
+  "claim": "Number 21 is cold [draws 1140-2169, current machine]",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "- (drawn less than 10% of the time)",
+  "discovery_p": 0.028995
+ },
+ {
+  "id": "M2_NUM_22",
+  "claim": "Number 22 is cold [draws 1140-2169, current machine]",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "- (drawn less than 10% of the time)",
+  "discovery_p": 0.323839
+ },
+ {
+  "id": "M2_NUM_23",
+  "claim": "Number 23 is hot [draws 1140-2169, current machine]",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "+ (drawn more than 10% of the time)",
+  "discovery_p": 0.375596
+ },
+ {
+  "id": "M2_NUM_24",
+  "claim": "Number 24 is hot [draws 1140-2169, current machine]",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "+ (drawn more than 10% of the time)",
+  "discovery_p": 0.785216
+ },
+ {
+  "id": "M2_NUM_25",
+  "claim": "Number 25 is cold [draws 1140-2169, current machine]",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "- (drawn less than 10% of the time)",
+  "discovery_p": 0.190636
+ },
+ {
+  "id": "M2_NUM_26",
+  "claim": "Number 26 is cold [draws 1140-2169, current machine]",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "- (drawn less than 10% of the time)",
+  "discovery_p": 0.378906
+ },
+ {
+  "id": "M2_NUM_27",
+  "claim": "Number 27 is hot [draws 1140-2169, current machine]",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "+ (drawn more than 10% of the time)",
+  "discovery_p": 0.111927
+ },
+ {
+  "id": "M2_NUM_28",
+  "claim": "Number 28 is hot [draws 1140-2169, current machine]",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "+ (drawn more than 10% of the time)",
+  "discovery_p": 0.632541
+ },
+ {
+  "id": "M2_NUM_29",
+  "claim": "Number 29 is cold [draws 1140-2169, current machine]",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "- (drawn less than 10% of the time)",
+  "discovery_p": 0.574221
+ },
+ {
+  "id": "M2_NUM_30",
+  "claim": "Number 30 is hot [draws 1140-2169, current machine]",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "+ (drawn more than 10% of the time)",
+  "discovery_p": 0.197183
+ },
+ {
+  "id": "M2_NUM_31",
+  "claim": "Number 31 is cold [draws 1140-2169, current machine]",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "- (drawn less than 10% of the time)",
+  "discovery_p": 0.648052
+ },
+ {
+  "id": "M2_NUM_32",
+  "claim": "Number 32 is cold [draws 1140-2169, current machine]",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "- (drawn less than 10% of the time)",
+  "discovery_p": 0.648052
+ },
+ {
+  "id": "M2_NUM_33",
+  "claim": "Number 33 is cold [draws 1140-2169, current machine]",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "- (drawn less than 10% of the time)",
+  "discovery_p": 0.969617
+ },
+ {
+  "id": "M2_NUM_34",
+  "claim": "Number 34 is hot [draws 1140-2169, current machine]",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "+ (drawn more than 10% of the time)",
+  "discovery_p": 0.785216
+ },
+ {
+  "id": "M2_NUM_35",
+  "claim": "Number 35 is hot [draws 1140-2169, current machine]",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "+ (drawn more than 10% of the time)",
+  "discovery_p": 0.16457
+ },
+ {
+  "id": "M2_NUM_36",
+  "claim": "Number 36 is hot [draws 1140-2169, current machine]",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "+ (drawn more than 10% of the time)",
+  "discovery_p": 0.56155
+ },
+ {
+  "id": "M2_NUM_37",
+  "claim": "Number 37 is hot [draws 1140-2169, current machine]",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "+ (drawn more than 10% of the time)",
+  "discovery_p": 0.632541
+ },
+ {
+  "id": "M2_NUM_38",
+  "claim": "Number 38 is hot [draws 1140-2169, current machine]",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "+ (drawn more than 10% of the time)",
+  "discovery_p": 1.0
+ },
+ {
+  "id": "M2_NUM_39",
+  "claim": "Number 39 is hot [draws 1140-2169, current machine]",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "+ (drawn more than 10% of the time)",
+  "discovery_p": 0.632541
+ },
+ {
+  "id": "M2_NUM_40",
+  "claim": "Number 40 is hot [draws 1140-2169, current machine]",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "+ (drawn more than 10% of the time)",
+  "discovery_p": 0.865574
+ },
+ {
+  "id": "M2_NUM_41",
+  "claim": "Number 41 is cold [draws 1140-2169, current machine]",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "- (drawn less than 10% of the time)",
+  "discovery_p": 0.102263
+ },
+ {
+  "id": "M2_NUM_42",
+  "claim": "Number 42 is cold [draws 1140-2169, current machine]",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "- (drawn less than 10% of the time)",
+  "discovery_p": 0.805169
+ },
+ {
+  "id": "M2_NUM_43",
+  "claim": "Number 43 is cold [draws 1140-2169, current machine]",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "- (drawn less than 10% of the time)",
+  "discovery_p": 0.805169
+ },
+ {
+  "id": "M2_NUM_44",
+  "claim": "Number 44 is hot [draws 1140-2169, current machine]",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "+ (drawn more than 10% of the time)",
+  "discovery_p": 0.432758
+ },
+ {
+  "id": "M2_NUM_45",
+  "claim": "Number 45 is hot [draws 1140-2169, current machine]",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "+ (drawn more than 10% of the time)",
+  "discovery_p": 0.707301
+ },
+ {
+  "id": "M2_NUM_46",
+  "claim": "Number 46 is hot [draws 1140-2169, current machine]",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "+ (drawn more than 10% of the time)",
+  "discovery_p": 0.32348
+ },
+ {
+  "id": "M2_NUM_47",
+  "claim": "Number 47 is cold [draws 1140-2169, current machine]",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "- (drawn less than 10% of the time)",
+  "discovery_p": 0.229756
+ },
+ {
+  "id": "M2_NUM_48",
+  "claim": "Number 48 is cold [draws 1140-2169, current machine]",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "- (drawn less than 10% of the time)",
+  "discovery_p": 0.805169
+ },
+ {
+  "id": "M2_NUM_49",
+  "claim": "Number 49 is cold [draws 1140-2169, current machine]",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "- (drawn less than 10% of the time)",
+  "discovery_p": 0.323839
+ },
+ {
+  "id": "M2_NUM_50",
+  "claim": "Number 50 is cold [draws 1140-2169, current machine]",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "- (drawn less than 10% of the time)",
+  "discovery_p": 0.805169
+ },
+ {
+  "id": "M2_NUM_51",
+  "claim": "Number 51 is hot [draws 1140-2169, current machine]",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "+ (drawn more than 10% of the time)",
+  "discovery_p": 0.865574
+ },
+ {
+  "id": "M2_NUM_52",
+  "claim": "Number 52 is hot [draws 1140-2169, current machine]",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "+ (drawn more than 10% of the time)",
+  "discovery_p": 0.432758
+ },
+ {
+  "id": "M2_NUM_53",
+  "claim": "Number 53 is hot [draws 1140-2169, current machine]",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "+ (drawn more than 10% of the time)",
+  "discovery_p": 0.073723
+ },
+ {
+  "id": "M2_NUM_54",
+  "claim": "Number 54 is hot [draws 1140-2169, current machine]",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "+ (drawn more than 10% of the time)",
+  "discovery_p": 0.276438
+ },
+ {
+  "id": "M2_NUM_55",
+  "claim": "Number 55 is cold [draws 1140-2169, current machine]",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "- (drawn less than 10% of the time)",
+  "discovery_p": 0.038184
+ },
+ {
+  "id": "M2_NUM_56",
+  "claim": "Number 56 is hot [draws 1140-2169, current machine]",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "+ (drawn more than 10% of the time)",
+  "discovery_p": 0.432758
+ },
+ {
+  "id": "M2_NUM_57",
+  "claim": "Number 57 is cold [draws 1140-2169, current machine]",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "- (drawn less than 10% of the time)",
+  "discovery_p": 0.049696
+ },
+ {
+  "id": "M2_NUM_58",
+  "claim": "Number 58 is cold [draws 1140-2169, current machine]",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "- (drawn less than 10% of the time)",
+  "discovery_p": 0.805169
+ },
+ {
+  "id": "M2_NUM_59",
+  "claim": "Number 59 is cold [draws 1140-2169, current machine]",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "- (drawn less than 10% of the time)",
+  "discovery_p": 0.805169
+ },
+ {
+  "id": "M2_NUM_60",
+  "claim": "Number 60 is cold [draws 1140-2169, current machine]",
+  "statistic": "times drawn, exact binomial(n, 0.1)",
+  "direction": "- (drawn less than 10% of the time)",
+  "discovery_p": 0.504426
+ },
+ {
+  "id": "M2_SET_HOT6",
+  "claim": "The set 2, 10, 11, 27, 35, 53 is hot [draws 1140-2169, current machine]",
+  "statistic": "hits on the frozen set; discovery p adjusted for selection by simulation, confirmation exact",
+  "direction": "+ (more hits than 0.6 per draw)",
+  "discovery_p": 0.249517
+ },
+ {
+  "id": "M2_SET_COLD6",
+  "claim": "The set 7, 15, 21, 41, 55, 57 is cold [draws 1140-2169, current machine]",
+  "statistic": "hits on the frozen set; discovery p adjusted for selection by simulation, confirmation exact",
+  "direction": "- (fewer hits than 0.6 per draw)",
+  "discovery_p": 0.273515
+ },
+ {
+  "id": "M2_PAIR_TOP",
+  "claim": "The pair 10, 53 comes together too often [draws 1140-2169, current machine]",
+  "statistic": "times drawn together; discovery p adjusted for choosing the top of 1,770 pairs",
+  "direction": "+ (more than 30/3540 of draws)",
+  "discovery_p": 0.940871
+ },
+ {
+  "id": "M2_FIRST_TOP",
+  "claim": "Number 28 is the first ball too often [draws 1140-2169, current machine]",
+  "statistic": "times drawn first; discovery p adjusted for choosing the top of 60",
+  "direction": "+ (more than 1/60 of draws)",
+  "discovery_p": 0.44277
+ },
+ {
+  "id": "M2_WEIGHTED_HOT",
+  "claim": "Numbers above average in draws 1140-2169 stay above average, in proportion [draws 1140-2169, current machine]",
+  "statistic": "sum of draws 1140-2169 z-scores over the numbers drawn; discovery p equals FREQ_CHI2",
+  "direction": "+ (higher than fair)",
+  "discovery_p": 0.228251
+ },
+ {
+  "id": "M2_BET_HOT_10",
+  "claim": "Betting on the six numbers most drawn in the last 10 draws beats random choice [draws 1140-2169, current machine]",
+  "statistic": "walk-forward hits from draw 1640 on, exact hypergeometric null",
+  "direction": "+ (more than 0.6 hits per draw)",
+  "discovery_p": 0.319629
+ },
+ {
+  "id": "M2_BET_HOT_25",
+  "claim": "Betting on the six numbers most drawn in the last 25 draws beats random choice [draws 1140-2169, current machine]",
+  "statistic": "walk-forward hits from draw 1640 on, exact hypergeometric null",
+  "direction": "+ (more than 0.6 hits per draw)",
+  "discovery_p": 0.6539
+ },
+ {
+  "id": "M2_BET_HOT_50",
+  "claim": "Betting on the six numbers most drawn in the last 50 draws beats random choice [draws 1140-2169, current machine]",
+  "statistic": "walk-forward hits from draw 1640 on, exact hypergeometric null",
+  "direction": "+ (more than 0.6 hits per draw)",
+  "discovery_p": 0.114694
+ },
+ {
+  "id": "M2_BET_HOT_100",
+  "claim": "Betting on the six numbers most drawn in the last 100 draws beats random choice [draws 1140-2169, current machine]",
+  "statistic": "walk-forward hits from draw 1640 on, exact hypergeometric null",
+  "direction": "+ (more than 0.6 hits per draw)",
+  "discovery_p": 0.364731
+ },
+ {
+  "id": "M2_BET_HOT_250",
+  "claim": "Betting on the six numbers most drawn in the last 250 draws beats random choice [draws 1140-2169, current machine]",
+  "statistic": "walk-forward hits from draw 1640 on, exact hypergeometric null",
+  "direction": "+ (more than 0.6 hits per draw)",
+  "discovery_p": 0.18478
+ },
+ {
+  "id": "M2_BET_HOT_500",
+  "claim": "Betting on the six numbers most drawn in the last 500 draws beats random choice [draws 1140-2169, current machine]",
+  "statistic": "walk-forward hits from draw 1640 on, exact hypergeometric null",
+  "direction": "+ (more than 0.6 hits per draw)",
+  "discovery_p": 0.484961
+ },
+ {
+  "id": "M2_BET_HOT_ALL",
+  "claim": "Betting on the six numbers most drawn in all earlier draws beats random choice [draws 1140-2169, current machine]",
+  "statistic": "walk-forward hits from draw 1640 on, exact hypergeometric null",
+  "direction": "+ (more than 0.6 hits per draw)",
+  "discovery_p": 0.484961
+ },
+ {
+  "id": "M2_BET_COLD_10",
+  "claim": "Betting on the six numbers least drawn in the last 10 draws beats random choice [draws 1140-2169, current machine]",
+  "statistic": "walk-forward hits from draw 1640 on, exact hypergeometric null",
+  "direction": "+ (more than 0.6 hits per draw)",
+  "discovery_p": 0.950466
+ },
+ {
+  "id": "M2_BET_COLD_25",
+  "claim": "Betting on the six numbers least drawn in the last 25 draws beats random choice [draws 1140-2169, current machine]",
+  "statistic": "walk-forward hits from draw 1640 on, exact hypergeometric null",
+  "direction": "+ (more than 0.6 hits per draw)",
+  "discovery_p": 0.956613
+ },
+ {
+  "id": "M2_BET_COLD_50",
+  "claim": "Betting on the six numbers least drawn in the last 50 draws beats random choice [draws 1140-2169, current machine]",
+  "statistic": "walk-forward hits from draw 1640 on, exact hypergeometric null",
+  "direction": "+ (more than 0.6 hits per draw)",
+  "discovery_p": 0.719881
+ },
+ {
+  "id": "M2_BET_COLD_100",
+  "claim": "Betting on the six numbers least drawn in the last 100 draws beats random choice [draws 1140-2169, current machine]",
+  "statistic": "walk-forward hits from draw 1640 on, exact hypergeometric null",
+  "direction": "+ (more than 0.6 hits per draw)",
+  "discovery_p": 0.971469
+ },
+ {
+  "id": "M2_BET_COLD_250",
+  "claim": "Betting on the six numbers least drawn in the last 250 draws beats random choice [draws 1140-2169, current machine]",
+  "statistic": "walk-forward hits from draw 1640 on, exact hypergeometric null",
+  "direction": "+ (more than 0.6 hits per draw)",
+  "discovery_p": 0.698548
+ },
+ {
+  "id": "M2_BET_COLD_500",
+  "claim": "Betting on the six numbers least drawn in the last 500 draws beats random choice [draws 1140-2169, current machine]",
+  "statistic": "walk-forward hits from draw 1640 on, exact hypergeometric null",
+  "direction": "+ (more than 0.6 hits per draw)",
+  "discovery_p": 0.298018
+ },
+ {
+  "id": "M2_BET_COLD_ALL",
+  "claim": "Betting on the six numbers least drawn in all earlier draws beats random choice [draws 1140-2169, current machine]",
+  "statistic": "walk-forward hits from draw 1640 on, exact hypergeometric null",
+  "direction": "+ (more than 0.6 hits per draw)",
+  "discovery_p": 0.797316
+ },
+ {
+  "id": "M2_BET_OVERDUE",
+  "claim": "Betting on the six numbers longest absent beats random choice [draws 1140-2169, current machine]",
+  "statistic": "walk-forward hits from draw 1640 on, exact hypergeometric null",
+  "direction": "+ (more than 0.6 hits per draw)",
+  "discovery_p": 0.830765
+ },
+ {
+  "id": "MACHINE_CHI2",
+  "claim": "Number frequencies differ between the two machines (before and from draw 1140)",
+  "statistic": "chi-square of number x machine",
+  "direction": "+ (higher than fair)",
+  "discovery_p": 0.225052
+ }
+]
