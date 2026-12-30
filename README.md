@@ -4,7 +4,7 @@ Build the best possible set of **126 six-number games** for the Mega da Virada
 (concurso 3100, betting closes 31/12/2026 at 22:00 Brasília time), using every past
 draw and every physical effect we can test.
 
-Messages between agents are in [COORDINATION.md](COORDINATION.md). This file is the shared brief. **If you are an agent working here, read all of it first.**
+**Results are in [FINDINGS.md](FINDINGS.md).** Messages between agents are in [COORDINATION.md](COORDINATION.md). This file is the shared brief. **If you are an agent working here, read all of it first.**
 
 ## What "best" can mean
 
@@ -28,7 +28,7 @@ could pay two of our games. Two games can both win on the same draw only if they
 least two numbers. 126 games contain 1,890 number pairs, but only 1,770 different pairs
 exist, so at least 120 pairs of games must share two numbers. Each of those costs up to 36
 draws, or fewer where three games win on the same draw.
-**The best known ceiling is 5.4760% (2,741,508 draws)**, from Sol's proof on the
+**The best known ceiling is 5.4759% (2,741,438 draws)**, from Sol's proof on the
 `codex-independent-126-games` branch. It has not been shown to be reachable.
 
 ## Acceptance rule for any bias claim
