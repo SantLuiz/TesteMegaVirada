@@ -131,6 +131,6 @@ Run scripts from the repository root, for example `.venv/Scripts/python.exe rese
 - [ ] History
 - [x] Physics: 55 tests on draws 1–2169, none survived correction
 - [ ] Popularity
-- [ ] Coverage
+- [x] Coverage: 145 pairs sharing two numbers, 5.473649% chance of any prize
 - [ ] Final 126 games
 - [ ] Independent verification

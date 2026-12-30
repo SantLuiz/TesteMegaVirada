@@ -1,0 +1,387 @@
+[
+ {
+  "id": "ball_freq_chi2",
+  "claim": "Some of the 60 balls are drawn more often (any cause: mass, size, wear) [draws from 1140, one drum]",
+  "statistic": "chi-square of the 60 ball counts",
+  "direction": "greater than chance",
+  "discovery_p": 0.24029
+ },
+ {
+  "id": "ink_mass",
+  "claim": "Balls with more printed ink (digit stroke count) are drawn at a different rate [draws from 1140, one drum]",
+  "statistic": "covariance of ball count with stroke count of the label",
+  "direction": "higher than chance",
+  "discovery_p": 0.4236
+ },
+ {
+  "id": "load_trend",
+  "claim": "Number order (loading/rack position proxy) shifts frequency linearly [draws from 1140, one drum]",
+  "statistic": "covariance of ball count with number",
+  "direction": "lower than chance",
+  "discovery_p": 0.47359
+ },
+ {
+  "id": "load_edges",
+  "claim": "Balls at the ends of the number order differ from the middle [draws from 1140, one drum]",
+  "statistic": "covariance of ball count with (number-30.5)^2",
+  "direction": "higher than chance",
+  "discovery_p": 0.92985
+ },
+ {
+  "id": "load_first_ball",
+  "claim": "The first ball extracted remembers the loading order [draws from 1140, one drum]",
+  "statistic": "mean number of the first ball",
+  "direction": "lower than chance",
+  "discovery_p": 0.3966
+ },
+ {
+  "id": "load_adjacent",
+  "claim": "Neighbouring numbers, loaded together, come out together more or less often [draws from 1140, one drum]",
+  "statistic": "count of consecutive-number pairs within draws",
+  "direction": "higher than chance",
+  "discovery_p": 1
+ },
+ {
+  "id": "extraction_order",
+  "claim": "Low or high numbers come out earlier within a draw [draws from 1140, one drum]",
+  "statistic": "sum of (position-3.5) x number",
+  "direction": "higher than chance",
+  "discovery_p": 0.50858
+ },
+ {
+  "id": "previous_draw",
+  "claim": "Balls drawn last time (handled, charged, reloaded last) come out more or less often [draws from 1140, one drum]",
+  "statistic": "numbers shared with the previous draw",
+  "direction": "lower than chance",
+  "discovery_p": 0.85952
+ },
+ {
+  "id": "ball_freq_persist",
+  "claim": "Per-ball frequency deviations persist over time [draws from 1140, one drum]",
+  "statistic": "discovery: correlation of ball counts, first vs second half; confirmation: counts projected on the frozen discovery counts",
+  "direction": "positive",
+  "discovery_p": 0.47009
+ },
+ {
+  "id": "colour_units",
+  "claim": "Colour paint by last digit changes frequency [draws from 1140, one drum]",
+  "statistic": "chi-square over last digit; confirmation: projection on the frozen discovery pattern",
+  "direction": "greater than chance",
+  "discovery_p": 0.52525
+ },
+ {
+  "id": "colour_tens",
+  "claim": "Colour paint by block of ten changes frequency [draws from 1140, one drum]",
+  "statistic": "chi-square over 01-10, 11-20, ...; confirmation: projection on the frozen discovery pattern",
+  "direction": "greater than chance",
+  "discovery_p": 0.5964
+ },
+ {
+  "id": "single_kp_sum_day0",
+  "claim": "kp_sum_day0 changes which balls are drawn [draws from 1140, one drum] [same-day value: not fully known before betting closes]",
+  "statistic": "sum over balls of squared covariance with the covariate; confirmation: covariances projected on the frozen discovery pattern",
+  "direction": "same per-ball pattern as in discovery (positive projection)",
+  "discovery_p": 0.54391
+ },
+ {
+  "id": "single_kp_sum_lag1",
+  "claim": "kp_sum_lag1 changes which balls are drawn [draws from 1140, one drum]",
+  "statistic": "sum over balls of squared covariance with the covariate; confirmation: covariances projected on the frozen discovery pattern",
+  "direction": "same per-ball pattern as in discovery (positive projection)",
+  "discovery_p": 0.61323
+ },
+ {
+  "id": "single_kp_sum_prev7",
+  "claim": "kp_sum_prev7 changes which balls are drawn [draws from 1140, one drum]",
+  "statistic": "sum over balls of squared covariance with the covariate; confirmation: covariances projected on the frozen discovery pattern",
+  "direction": "same per-ball pattern as in discovery (positive projection)",
+  "discovery_p": 0.96784
+ },
+ {
+  "id": "single_Ap_day0",
+  "claim": "Ap_day0 changes which balls are drawn [draws from 1140, one drum] [same-day value: not fully known before betting closes]",
+  "statistic": "sum over balls of squared covariance with the covariate; confirmation: covariances projected on the frozen discovery pattern",
+  "direction": "same per-ball pattern as in discovery (positive projection)",
+  "discovery_p": 0.65589
+ },
+ {
+  "id": "single_Ap_lag1",
+  "claim": "Ap_lag1 changes which balls are drawn [draws from 1140, one drum]",
+  "statistic": "sum over balls of squared covariance with the covariate; confirmation: covariances projected on the frozen discovery pattern",
+  "direction": "same per-ball pattern as in discovery (positive projection)",
+  "discovery_p": 0.85569
+ },
+ {
+  "id": "single_Ap_prev7",
+  "claim": "Ap_prev7 changes which balls are drawn [draws from 1140, one drum]",
+  "statistic": "sum over balls of squared covariance with the covariate; confirmation: covariances projected on the frozen discovery pattern",
+  "direction": "same per-ball pattern as in discovery (positive projection)",
+  "discovery_p": 0.84003
+ },
+ {
+  "id": "single_sunspot_day0",
+  "claim": "sunspot_day0 changes which balls are drawn [draws from 1140, one drum] [same-day value: not fully known before betting closes]",
+  "statistic": "sum over balls of squared covariance with the covariate; confirmation: covariances projected on the frozen discovery pattern",
+  "direction": "same per-ball pattern as in discovery (positive projection)",
+  "discovery_p": 0.20097
+ },
+ {
+  "id": "single_sunspot_lag1",
+  "claim": "sunspot_lag1 changes which balls are drawn [draws from 1140, one drum]",
+  "statistic": "sum over balls of squared covariance with the covariate; confirmation: covariances projected on the frozen discovery pattern",
+  "direction": "same per-ball pattern as in discovery (positive projection)",
+  "discovery_p": 0.17614
+ },
+ {
+  "id": "single_sunspot_prev7",
+  "claim": "sunspot_prev7 changes which balls are drawn [draws from 1140, one drum]",
+  "statistic": "sum over balls of squared covariance with the covariate; confirmation: covariances projected on the frozen discovery pattern",
+  "direction": "same per-ball pattern as in discovery (positive projection)",
+  "discovery_p": 0.39277
+ },
+ {
+  "id": "single_F107obs_day0",
+  "claim": "F107obs_day0 changes which balls are drawn [draws from 1140, one drum] [same-day value: not fully known before betting closes]",
+  "statistic": "sum over balls of squared covariance with the covariate; confirmation: covariances projected on the frozen discovery pattern",
+  "direction": "same per-ball pattern as in discovery (positive projection)",
+  "discovery_p": 0.12698
+ },
+ {
+  "id": "single_F107obs_lag1",
+  "claim": "F107obs_lag1 changes which balls are drawn [draws from 1140, one drum]",
+  "statistic": "sum over balls of squared covariance with the covariate; confirmation: covariances projected on the frozen discovery pattern",
+  "direction": "same per-ball pattern as in discovery (positive projection)",
+  "discovery_p": 0.21946
+ },
+ {
+  "id": "single_F107obs_prev7",
+  "claim": "F107obs_prev7 changes which balls are drawn [draws from 1140, one drum]",
+  "statistic": "sum over balls of squared covariance with the covariate; confirmation: covariances projected on the frozen discovery pattern",
+  "direction": "same per-ball pattern as in discovery (positive projection)",
+  "discovery_p": 0.13548
+ },
+ {
+  "id": "single_moon_phase",
+  "claim": "moon_phase changes which balls are drawn [draws from 1140, one drum]",
+  "statistic": "sum over balls of squared covariance with the covariate; confirmation: covariances projected on the frozen discovery pattern",
+  "direction": "same per-ball pattern as in discovery (positive projection)",
+  "discovery_p": 0.82686
+ },
+ {
+  "id": "single_moon_distance",
+  "claim": "moon_distance changes which balls are drawn [draws from 1140, one drum]",
+  "statistic": "sum over balls of squared covariance with the covariate; confirmation: covariances projected on the frozen discovery pattern",
+  "direction": "same per-ball pattern as in discovery (positive projection)",
+  "discovery_p": 0.33694
+ },
+ {
+  "id": "single_tide_strength",
+  "claim": "tide_strength changes which balls are drawn [draws from 1140, one drum]",
+  "statistic": "sum over balls of squared covariance with the covariate; confirmation: covariances projected on the frozen discovery pattern",
+  "direction": "same per-ball pattern as in discovery (positive projection)",
+  "discovery_p": 0.04699
+ },
+ {
+  "id": "single_season",
+  "claim": "season changes which balls are drawn [draws from 1140, one drum]",
+  "statistic": "sum over balls of squared covariance with the covariate; confirmation: covariances projected on the frozen discovery pattern",
+  "direction": "same per-ball pattern as in discovery (positive projection)",
+  "discovery_p": 0.83886
+ },
+ {
+  "id": "single_wear_time",
+  "claim": "wear_time changes which balls are drawn [draws from 1140, one drum]",
+  "statistic": "sum over balls of squared covariance with the covariate; confirmation: covariances projected on the frozen discovery pattern",
+  "direction": "same per-ball pattern as in discovery (positive projection)",
+  "discovery_p": 0.17114
+ },
+ {
+  "id": "single_venue_truck",
+  "claim": "venue_truck changes which balls are drawn [draws from 1140, one drum]",
+  "statistic": "sum over balls of squared covariance with the covariate; confirmation: covariances projected on the frozen discovery pattern",
+  "direction": "same per-ball pattern as in discovery (positive projection)",
+  "discovery_p": 0.13598
+ },
+ {
+  "id": "single_venue_latitude",
+  "claim": "venue_latitude changes which balls are drawn [draws from 1140, one drum]",
+  "statistic": "sum over balls of squared covariance with the covariate; confirmation: covariances projected on the frozen discovery pattern",
+  "direction": "same per-ball pattern as in discovery (positive projection)",
+  "discovery_p": 0.84436
+ },
+ {
+  "id": "single_venue_region",
+  "claim": "venue_region changes which balls are drawn [draws from 1140, one drum]",
+  "statistic": "sum over balls of squared covariance with the covariate; confirmation: covariances projected on the frozen discovery pattern",
+  "direction": "same per-ball pattern as in discovery (positive projection)",
+  "discovery_p": 0.57624
+ },
+ {
+  "id": "drum_tens",
+  "claim": "The six tens-digit balls of the old drum were unequal [draws 1-1139, two digit drums; cannot be confirmed on later draws]",
+  "statistic": "chi-square over tens digit",
+  "direction": "greater than chance",
+  "discovery_p": 0.86519
+ },
+ {
+  "id": "drum_units",
+  "claim": "The ten units-digit balls of the old drum were unequal [draws 1-1139, two digit drums; cannot be confirmed on later draws]",
+  "statistic": "chi-square over units digit",
+  "direction": "greater than chance",
+  "discovery_p": 0.1993
+ },
+ {
+  "id": "drum_tens_repeat",
+  "claim": "A tens ball returned to the drum came out again too often or too rarely [draws 1-1139, two digit drums; cannot be confirmed on later draws]",
+  "statistic": "successive extractions with equal tens digit",
+  "direction": "lower than chance",
+  "discovery_p": 0.67022
+ },
+ {
+  "id": "drum_units_repeat",
+  "claim": "A units ball returned to the drum came out again too often or too rarely [draws 1-1139, two digit drums; cannot be confirmed on later draws]",
+  "statistic": "successive extractions with equal units digit",
+  "direction": "lower than chance",
+  "discovery_p": 0.7762
+ },
+ {
+  "id": "drums_kp_sum_day0",
+  "claim": "kp_sum_day0 changes which digit balls are drawn [draws 1-1139, two digit drums; cannot be confirmed on later draws] [same-day value: not fully known before betting closes]",
+  "statistic": "sum over balls of squared covariance with the covariate; confirmation: covariances projected on the frozen discovery pattern",
+  "direction": "same per-ball pattern as in discovery (positive projection)",
+  "discovery_p": 0.10448
+ },
+ {
+  "id": "drums_kp_sum_lag1",
+  "claim": "kp_sum_lag1 changes which digit balls are drawn [draws 1-1139, two digit drums; cannot be confirmed on later draws]",
+  "statistic": "sum over balls of squared covariance with the covariate; confirmation: covariances projected on the frozen discovery pattern",
+  "direction": "same per-ball pattern as in discovery (positive projection)",
+  "discovery_p": 0.11765
+ },
+ {
+  "id": "drums_kp_sum_prev7",
+  "claim": "kp_sum_prev7 changes which digit balls are drawn [draws 1-1139, two digit drums; cannot be confirmed on later draws]",
+  "statistic": "sum over balls of squared covariance with the covariate; confirmation: covariances projected on the frozen discovery pattern",
+  "direction": "same per-ball pattern as in discovery (positive projection)",
+  "discovery_p": 0.15131
+ },
+ {
+  "id": "drums_Ap_day0",
+  "claim": "Ap_day0 changes which digit balls are drawn [draws 1-1139, two digit drums; cannot be confirmed on later draws] [same-day value: not fully known before betting closes]",
+  "statistic": "sum over balls of squared covariance with the covariate; confirmation: covariances projected on the frozen discovery pattern",
+  "direction": "same per-ball pattern as in discovery (positive projection)",
+  "discovery_p": 0.46626
+ },
+ {
+  "id": "drums_Ap_lag1",
+  "claim": "Ap_lag1 changes which digit balls are drawn [draws 1-1139, two digit drums; cannot be confirmed on later draws]",
+  "statistic": "sum over balls of squared covariance with the covariate; confirmation: covariances projected on the frozen discovery pattern",
+  "direction": "same per-ball pattern as in discovery (positive projection)",
+  "discovery_p": 0.89352
+ },
+ {
+  "id": "drums_Ap_prev7",
+  "claim": "Ap_prev7 changes which digit balls are drawn [draws 1-1139, two digit drums; cannot be confirmed on later draws]",
+  "statistic": "sum over balls of squared covariance with the covariate; confirmation: covariances projected on the frozen discovery pattern",
+  "direction": "same per-ball pattern as in discovery (positive projection)",
+  "discovery_p": 0.34594
+ },
+ {
+  "id": "drums_sunspot_day0",
+  "claim": "sunspot_day0 changes which digit balls are drawn [draws 1-1139, two digit drums; cannot be confirmed on later draws] [same-day value: not fully known before betting closes]",
+  "statistic": "sum over balls of squared covariance with the covariate; confirmation: covariances projected on the frozen discovery pattern",
+  "direction": "same per-ball pattern as in discovery (positive projection)",
+  "discovery_p": 0.08665
+ },
+ {
+  "id": "drums_sunspot_lag1",
+  "claim": "sunspot_lag1 changes which digit balls are drawn [draws 1-1139, two digit drums; cannot be confirmed on later draws]",
+  "statistic": "sum over balls of squared covariance with the covariate; confirmation: covariances projected on the frozen discovery pattern",
+  "direction": "same per-ball pattern as in discovery (positive projection)",
+  "discovery_p": 0.06699
+ },
+ {
+  "id": "drums_sunspot_prev7",
+  "claim": "sunspot_prev7 changes which digit balls are drawn [draws 1-1139, two digit drums; cannot be confirmed on later draws]",
+  "statistic": "sum over balls of squared covariance with the covariate; confirmation: covariances projected on the frozen discovery pattern",
+  "direction": "same per-ball pattern as in discovery (positive projection)",
+  "discovery_p": 0.1918
+ },
+ {
+  "id": "drums_F107obs_day0",
+  "claim": "F107obs_day0 changes which digit balls are drawn [draws 1-1139, two digit drums; cannot be confirmed on later draws] [same-day value: not fully known before betting closes]",
+  "statistic": "sum over balls of squared covariance with the covariate; confirmation: covariances projected on the frozen discovery pattern",
+  "direction": "same per-ball pattern as in discovery (positive projection)",
+  "discovery_p": 0.13114
+ },
+ {
+  "id": "drums_F107obs_lag1",
+  "claim": "F107obs_lag1 changes which digit balls are drawn [draws 1-1139, two digit drums; cannot be confirmed on later draws]",
+  "statistic": "sum over balls of squared covariance with the covariate; confirmation: covariances projected on the frozen discovery pattern",
+  "direction": "same per-ball pattern as in discovery (positive projection)",
+  "discovery_p": 0.04283
+ },
+ {
+  "id": "drums_F107obs_prev7",
+  "claim": "F107obs_prev7 changes which digit balls are drawn [draws 1-1139, two digit drums; cannot be confirmed on later draws]",
+  "statistic": "sum over balls of squared covariance with the covariate; confirmation: covariances projected on the frozen discovery pattern",
+  "direction": "same per-ball pattern as in discovery (positive projection)",
+  "discovery_p": 0.13848
+ },
+ {
+  "id": "drums_moon_phase",
+  "claim": "moon_phase changes which digit balls are drawn [draws 1-1139, two digit drums; cannot be confirmed on later draws]",
+  "statistic": "sum over balls of squared covariance with the covariate; confirmation: covariances projected on the frozen discovery pattern",
+  "direction": "same per-ball pattern as in discovery (positive projection)",
+  "discovery_p": 0.79403
+ },
+ {
+  "id": "drums_moon_distance",
+  "claim": "moon_distance changes which digit balls are drawn [draws 1-1139, two digit drums; cannot be confirmed on later draws]",
+  "statistic": "sum over balls of squared covariance with the covariate; confirmation: covariances projected on the frozen discovery pattern",
+  "direction": "same per-ball pattern as in discovery (positive projection)",
+  "discovery_p": 0.06099
+ },
+ {
+  "id": "drums_tide_strength",
+  "claim": "tide_strength changes which digit balls are drawn [draws 1-1139, two digit drums; cannot be confirmed on later draws]",
+  "statistic": "sum over balls of squared covariance with the covariate; confirmation: covariances projected on the frozen discovery pattern",
+  "direction": "same per-ball pattern as in discovery (positive projection)",
+  "discovery_p": 0.45792
+ },
+ {
+  "id": "drums_season",
+  "claim": "season changes which digit balls are drawn [draws 1-1139, two digit drums; cannot be confirmed on later draws]",
+  "statistic": "sum over balls of squared covariance with the covariate; confirmation: covariances projected on the frozen discovery pattern",
+  "direction": "same per-ball pattern as in discovery (positive projection)",
+  "discovery_p": 0.60507
+ },
+ {
+  "id": "drums_wear_time",
+  "claim": "wear_time changes which digit balls are drawn [draws 1-1139, two digit drums; cannot be confirmed on later draws]",
+  "statistic": "sum over balls of squared covariance with the covariate; confirmation: covariances projected on the frozen discovery pattern",
+  "direction": "same per-ball pattern as in discovery (positive projection)",
+  "discovery_p": 0.24496
+ },
+ {
+  "id": "drums_venue_truck",
+  "claim": "venue_truck changes which digit balls are drawn [draws 1-1139, two digit drums; cannot be confirmed on later draws]",
+  "statistic": "sum over balls of squared covariance with the covariate; confirmation: covariances projected on the frozen discovery pattern",
+  "direction": "same per-ball pattern as in discovery (positive projection)",
+  "discovery_p": 0.38644
+ },
+ {
+  "id": "drums_venue_latitude",
+  "claim": "venue_latitude changes which digit balls are drawn [draws 1-1139, two digit drums; cannot be confirmed on later draws]",
+  "statistic": "sum over balls of squared covariance with the covariate; confirmation: covariances projected on the frozen discovery pattern",
+  "direction": "same per-ball pattern as in discovery (positive projection)",
+  "discovery_p": 0.10582
+ },
+ {
+  "id": "drums_venue_region",
+  "claim": "venue_region changes which digit balls are drawn [draws 1-1139, two digit drums; cannot be confirmed on later draws]",
+  "statistic": "sum over balls of squared covariance with the covariate; confirmation: covariances projected on the frozen discovery pattern",
+  "direction": "same per-ball pattern as in discovery (positive projection)",
+  "discovery_p": 0.06132
+ }
+]
