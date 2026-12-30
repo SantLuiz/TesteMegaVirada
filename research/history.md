@@ -145,3 +145,8 @@ limit, not an estimate: the data fit zero spread well, where the same game gains
 To reproduce: `.venv/Scripts/python.exe research/history.py`. It uses a fixed seed and four threads. It takes about
 25 seconds, or 80 the first time while it compiles. `--selftest` repeats the check on simulated
 draws and takes about three minutes.
+
+## Update: confirmation run
+
+The confirmation on draws 2170–3099 was run once, after this report was written. None of the 335
+hypotheses passed the rule. See `confirmation.json`.

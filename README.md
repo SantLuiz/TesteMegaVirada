@@ -133,5 +133,5 @@ Run scripts from the repository root, for example `.venv/Scripts/python.exe rese
 - [x] Physics: 55 tests on draws 1–2169, none survived correction
 - [x] Popularity: model built and tested on 5- and 6-hit winners
 - [x] Coverage: 145 pairs sharing two numbers, 5.473649% chance of any prize
-- [ ] Final 126 games
-- [ ] Independent verification
+- [ ] Final 126 games: two verified candidates, waiting for the owners to choose (see COORDINATION.md)
+- [x] Independent verification: `verification/report.md`

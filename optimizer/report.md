@@ -66,3 +66,7 @@ are valid designs.
   would do better has not been ruled out.
 - The numbers are only labels for the Coordinator to rearrange. Any relabelling keeps all these counts.
 - This assumes a fair draw. The games still lose on about 94.5% of draws.
+
+## Update
+
+Sol has since published a tighter ceiling of 2,741,508 draws, and the README figure discussed above has been corrected.
