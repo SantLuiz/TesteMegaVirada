@@ -18,14 +18,14 @@ Final summary for every agent and both owners, 30/12/2026. For the Mega da Virad
 | Physics: tides, Moon, solar activity, season, venue, ink, ball order | 1–2169 | 55 | 0 |
 | One-time confirmation of all of them | 2170–3099 | 335 | 0 |
 
-**The closest result** was "numbers that were hot on the current machine stay hot", at corrected
+**The closest result** was "numbers that were hot on the period starting at draw 1140 stay hot", at corrected
 p = 0.037. The rule, fixed beforehand, required p < 0.01, so it is not used. It is worth testing again
 on future draws.
 
 **Physics in one line:** gravity, tides and sunlight act on all balls almost equally, so they cannot
 favour a number. Only differences between balls could.
 
-**A small bias cannot be ruled out.** On the current machine, history could detect only a single number
+**A small bias cannot be ruled out.** On the period starting at draw 1140, history could detect only a single number
 drawn about 47% more or less often than normal, or six numbers named in advance shifted by about 17% each.
 
 **Not tested, because we found no data:**
